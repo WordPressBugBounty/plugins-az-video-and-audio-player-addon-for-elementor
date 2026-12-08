@@ -51,6 +51,7 @@ return [
     // Behavior
     'autoplay_next' => true,
     'start_item'    => 1,
+    'listen_in_order' => false,       // visitors can't pick tracks; starts at 1, always plays next
 
     // Colors
     'accent_color'  => '',

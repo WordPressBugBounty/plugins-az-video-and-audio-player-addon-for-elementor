@@ -56,6 +56,40 @@ video.lpl-player--video,
     background-size: cover;
 }
 
+/* Max Width + Alignment (Edit Player > General). The renderer only prints
+   .has-max-width when a valid width was set, so players without one are
+   untouched. A maximum, not a fixed width: the player still shrinks to fit a
+   narrower space (a phone). The 200px floor keeps the audio card's title and
+   progress bar readable when a very small value is typed, but never pushes
+   the player past a space that is itself narrower than 200px. */
+.lpl-player-wrap.has-max-width {
+    max-width: var(--lpl-max-width);
+    min-width: min(200px, 100%);
+}
+
+/* !important: block themes give every direct child of a constrained layout
+   margin-left/right: auto !important (core's .is-layout-constrained > :where()
+   rule), which would force Left and Right back to the middle. These selectors
+   are more specific, so they win that tie. */
+.lpl-player-wrap.has-max-width[data-lpl-align="left"] {
+    margin-left: 0 !important;
+    margin-right: auto !important;
+}
+.lpl-player-wrap.has-max-width[data-lpl-align="center"] {
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+.lpl-player-wrap.has-max-width[data-lpl-align="right"] {
+    margin-left: auto !important;
+    margin-right: 0 !important;
+}
+
+/* A vertical video already caps its width through its height cap. With a
+   Max Width too, the smaller of the two wins. */
+.lpl-player-wrap.lpl-video.is-portrait.has-max-width {
+    max-width: min(var(--lpl-max-width), calc(var(--lpl-portrait-max-height, 70vh) * var(--lpl-ratio-num, 0.5625)));
+}
+
 /* Plyr colours the volume thumb with --plyr-color-main but leaves the progress thumb white at position 0 — visually inconsistent before playback starts. This ties both thumbs to the same colour. */
 .plyr {
 	--plyr-range-thumb-background: var(--plyr-color-main, #00b2ff);

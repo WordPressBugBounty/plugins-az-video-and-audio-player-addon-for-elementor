@@ -1432,6 +1432,23 @@
         $form.on( 'change', 'select, input[type="text"], input[type="number"], input.lpl-cpm__preset-ref', requestFormPreview );
     }
 
+    // A brand-new post's copy boxes are printed with "..." where the ID goes
+    // ([lean_player id=...], #lpl-open-player-..., player="..."), because it
+    // has no ID until the first save. Fill the real one in once that save
+    // returns it, so Copy right after the first Publish gives a working
+    // shortcode instead of the placeholder.
+    function fillCopyBoxIds( postId ) {
+        if ( ! postId ) { return; }
+        $( '[data-lpl-shortcode-text]' ).each( function() {
+            var $text  = $( this );
+            var before = $text.text();
+            var after  = before.replace( /(id=|-(?:player|playlist)-|(?:player|playlist)=")\.\.\./g, '$1' + postId );
+            if ( after !== before ) {
+                $text.text( after );
+            }
+        } );
+    }
+
     // Shared POST to the screen's save endpoint. Both Publish/Update and
     // Save Draft go through this: same action/nonce (chosen by postType),
     // same form + source + poster merge, same disabled/label-in-flight
@@ -1515,6 +1532,7 @@
                 }
 
                 settings.postId = response.data.postId;
+                fillCopyBoxIds( response.data.postId );
                 if ( response.data.previewUrl ) {
                     enablePreviewButton( response.data.previewUrl );
                 }
@@ -3646,6 +3664,51 @@
         } );
     }
 
+    // ── Edit Player: Max Width + Alignment (General card) ─────────────────────
+    // Alignment only does something once a Max Width is set, so its row is
+    // shown only while the Max Width box has text. The Left/Center/Right
+    // buttons write into a hidden <select name="_player_align">, so saving
+    // and the live preview go through the form exactly like any other select:
+    // triggering 'change' on it reaches initFormLivePreview()'s delegated
+    // listener, which calls requestFormPreview().
+    function initMaxWidthAlign() {
+        var $input = $( '[data-lpl-edit-form] input[name="_max_width"]' );
+        var $row   = $( '[data-lpl-align-row]' );
+        if ( ! $input.length || ! $row.length ) { return; }
+
+        var $select  = $row.find( 'select[name="_player_align"]' );
+        var $options = $row.find( '[data-lpl-align-toggle-option]' );
+
+        function syncRow() {
+            $row.toggleClass( 'lpl-hidden', '' === $.trim( $input.val() ) );
+        }
+
+        function pick( value ) {
+            $options.each( function() {
+                var $opt = $( this );
+                $opt.attr( 'aria-pressed', $opt.attr( 'data-lpl-align-toggle-option' ) === value ? 'true' : 'false' );
+            } );
+            if ( $select.val() !== value ) {
+                $select.val( value ).trigger( 'change' );
+            }
+        }
+
+        $input.on( 'input', syncRow );
+
+        $options.on( 'click', function() {
+            pick( $( this ).attr( 'data-lpl-align-toggle-option' ) );
+        } );
+
+        $options.on( 'keydown', function( e ) {
+            if ( 'Enter' === e.key || ' ' === e.key ) {
+                e.preventDefault();
+                pick( $( this ).attr( 'data-lpl-align-toggle-option' ) );
+            }
+        } );
+
+        syncRow();
+    }
+
     // (lex-settings-core.js's initColorPickers) - defaultColor: false is what
     // makes the widget's own "Clear" button reset the input to '' (inherit)
     // instead of snapping back to a default color. Picking/clearing through
@@ -3709,6 +3772,7 @@
         initSwitches();
         initColorPicker();
         initSkinToggle();
+        initMaxWidthAlign();
         initFormLivePreview();
         initCsvCheckboxGroups();
         initAccessUpsell();

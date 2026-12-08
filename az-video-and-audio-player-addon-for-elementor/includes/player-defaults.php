@@ -114,6 +114,18 @@ return [
         // in class-player-renderer.php.
         'player_layout' => '',
 
+        // How wide the player may get, and where it sits when it is narrower
+        // than its space. Presentation only, like 'player_layout' above: never
+        // reaches Plyr, so both are absent from the renderer's *_SETTINGS_KEYS
+        // constants and from player-utils.js.
+        //
+        // max_width empty = fill the space (the behavior before these existed),
+        // and the renderer prints nothing extra. Any value goes through
+        // leanpl_sanitize_css_length() (functions-player.php), e.g. 300px or 60%.
+        // player_align only matters once max_width is set: left, center, right.
+        'max_width'    => '',
+        'player_align' => 'center',
+
         // Debugging
         'debug_mode' => false,
     ],

@@ -397,10 +397,25 @@ class Config {
      * @return int
      */
     public function get_start_item() {
+        // Listen in order always starts at the first item: the saved start
+        // item and the ?start_item= URL parameter would skip tracks.
+        if ( $this->is_listen_in_order() ) {
+            return 1;
+        }
         if ( leanpl_is_pro_active() && isset( $_GET['start_item'] ) ) {
             return max( 1, (int) $_GET['start_item'] );
         }
         return (int) ( $this->merged['start_item'] ?? 1 );
+    }
+
+    /**
+     * Whether visitors must listen in order: no picking tracks from the
+     * list, playback starts at item 1 and always moves on to the next one.
+     *
+     * @return bool
+     */
+    public function is_listen_in_order() {
+        return leanpl_is_pro_active() && ! empty( $this->merged['listen_in_order'] );
     }
 
     /**
@@ -508,7 +523,8 @@ class Config {
         $merged_player = \LeanPL\Config_Merger::get_instance()->merge( [] );
 
         return [
-            'autoplay_next'        => ! empty( $this->merged['autoplay_next'] ),
+            'autoplay_next'        => $this->is_listen_in_order() || ! empty( $this->merged['autoplay_next'] ),
+            'listen_in_order'      => $this->is_listen_in_order(),
             'playlist_height_mode' => $this->get_playlist_height_mode(),
             'playlist_type'        => $this->get_playlist_type(),
             'accent_color'         => $this->get_accent_color(),

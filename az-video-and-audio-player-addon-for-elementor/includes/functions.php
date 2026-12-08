@@ -150,6 +150,7 @@ function leanpl_get_playlist_pro_shortcode_keys(): array {
         'now_playing_style',
         'start_item',
         'auto_thumbnail',
+        'listen_in_order',
     ];
 }
 

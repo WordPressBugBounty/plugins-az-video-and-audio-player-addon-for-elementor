@@ -102,6 +102,37 @@ class Player_Renderer {
     }
 
     /**
+     * Max Width + Alignment for the player wrap.
+     *
+     * Returns nothing at all when `max_width` is empty or not a valid CSS
+     * length, so a player without a Max Width prints exactly the markup it
+     * printed before this setting existed. Otherwise: a class for the CSS
+     * to hook, the alignment as data-lpl-align (anything outside
+     * leanpl_get_player_align_options() falls back to center), and the
+     * width as a custom property for the wrap's inline style.
+     *
+     * @param array $config Merged player config.
+     * @return array{class: string, attrs: string, style: string}
+     */
+    private function get_max_width_parts( array $config ): array {
+        $max_width = leanpl_sanitize_css_length( $config['max_width'] ?? '' );
+        if ( $max_width === '' ) {
+            return [ 'class' => '', 'attrs' => '', 'style' => '' ];
+        }
+
+        $align = (string) ( $config['player_align'] ?? '' );
+        if ( ! isset( leanpl_get_player_align_options()[ $align ] ) ) {
+            $align = 'center';
+        }
+
+        return [
+            'class' => ' has-max-width',
+            'attrs' => ' data-lpl-align="' . esc_attr( $align ) . '"',
+            'style' => '--lpl-max-width: ' . $max_width,
+        ];
+    }
+
+    /**
      * Validate the `player_layout` config value against the layout registry.
      *
      * `player_layout` holds one of two shapes (Lock A11 — live reference,
@@ -411,19 +442,29 @@ class Player_Renderer {
 
       $portrait_num = leanpl_get_portrait_ratio_num( $config['ratio'] ?? '' );
 
+      $max_width_parts = $this->get_max_width_parts( $config );
+
       $wrap_classes = 'lpl-player-wrap lpl-video'
           . ( ! empty( $config['poster'] ) ? ' has-poster' : '' )
-          . ( $portrait_num !== '' ? ' is-portrait' : '' );
+          . ( $portrait_num !== '' ? ' is-portrait' : '' )
+          . $max_width_parts['class'];
 
+      $wrap_styles = [];
       if ( $portrait_num !== '' ) {
-          $wrap_style = '--lpl-ratio-num: ' . $portrait_num;
+          $wrap_styles[] = '--lpl-ratio-num: ' . $portrait_num;
 
           $max_height = leanpl_sanitize_css_length( $config['portrait_max_height'] ?? '' );
           if ( $max_height !== '' ) {
-              $wrap_style .= '; --lpl-portrait-max-height: ' . $max_height;
+              $wrap_styles[] = '--lpl-portrait-max-height: ' . $max_height;
           }
+      }
+      if ( $max_width_parts['style'] !== '' ) {
+          $wrap_styles[] = $max_width_parts['style'];
+      }
 
-          $wrap_attrs .= ' style="' . esc_attr( $wrap_style ) . '"';
+      $wrap_attrs .= $max_width_parts['attrs'];
+      if ( $wrap_styles ) {
+          $wrap_attrs .= ' style="' . esc_attr( implode( '; ', $wrap_styles ) ) . '"';
       }
 
       echo '<div class="' . esc_attr( $wrap_classes ) . '"' . $wrap_attrs . '>';
@@ -509,9 +550,15 @@ class Player_Renderer {
         // resolve_player_layout()), but the empty attribute value can't
         // itself be a CSS selector target, so .has-title fills that one gap.
         $has_poster = !empty( $config['poster'] );
+        $max_width_parts = $this->get_max_width_parts( $config );
         $wrap_classes = 'lpl-player-wrap lpl-audio'
             . ( $has_poster ? ' has-poster' : '' )
-            . ( ( ! $has_poster && $this->should_show_audio_title( $config, $layout ) ) ? ' has-title' : '' );
+            . ( ( ! $has_poster && $this->should_show_audio_title( $config, $layout ) ) ? ' has-title' : '' )
+            . $max_width_parts['class'];
+        $wrap_attrs  .= $max_width_parts['attrs'];
+        if ( $max_width_parts['style'] !== '' ) {
+            $wrap_attrs .= ' style="' . esc_attr( $max_width_parts['style'] ) . '"';
+        }
         echo '<div class="' . esc_attr( $wrap_classes ) . '"' . $wrap_attrs . '>';
 
         $this->render_html5_audio_markup($config, $data_settings, $layout);

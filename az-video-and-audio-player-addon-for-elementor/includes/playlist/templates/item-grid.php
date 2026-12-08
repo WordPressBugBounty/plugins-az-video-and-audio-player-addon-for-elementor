@@ -2,7 +2,7 @@
 /**
  * Playlist – Grid layout.
  *
- * Expects: $item_view, $is_active, $is_card.
+ * Expects: $config, $item_view, $is_active, $is_card.
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -19,6 +19,7 @@ if ( ! defined( 'ABSPATH' ) ) {
     data-lpl-source="<?php echo esc_attr( $item_view->get_source_json() ); ?>"
     aria-label="<?php echo esc_attr( $item_view->get_title() ); ?>"
     aria-pressed="<?php echo esc_attr( $is_active ? 'true' : 'false' ); ?>"
+    <?php if ( ! $is_active && $config->is_listen_in_order() ) : ?>aria-disabled="true"<?php endif; ?>
 >
     <span class="lpl-playlist__item-thumb-wrap" itemprop="thumbnail" aria-hidden="true">
         <?php if ( $item_view->get_thumb_url() ) : ?>
@@ -73,6 +74,9 @@ if ( ! defined( 'ABSPATH' ) ) {
         </span>
         <svg class="lpl-playlist__item-lock" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
             <path d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5Zm-3 8V7a3 3 0 1 1 6 0v3H9Z"/>
+        </svg>
+        <svg class="lpl-playlist__item-done" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/>
         </svg>
         <?php if ( $item_view->get_duration() ) : ?>
         <span class="lpl-playlist__item-duration" aria-hidden="true">

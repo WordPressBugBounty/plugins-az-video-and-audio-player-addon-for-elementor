@@ -186,6 +186,22 @@ function leanpl_get_ratio_options() {
 }
 
 /**
+ * Where a player with a Max Width sits in its space. SSOT for the per-player
+ * `_player_align` field: the Edit Player buttons, the save check and the
+ * renderer all read this list.
+ *
+ * Keys   : stored `_player_align` value, printed as data-lpl-align.
+ * Values : Human-readable label for admin UI.
+ */
+function leanpl_get_player_align_options() {
+    return [
+        'left'   => __( 'Left',   'vapfem' ),
+        'center' => __( 'Center', 'vapfem' ),
+        'right'  => __( 'Right',  'vapfem' ),
+    ];
+}
+
+/**
  * Player Layout Registry — SSOT for the control-bar layouts offered under the
  * "Preset" label in the UI. See CLAUDE.md "Vocabulary: skin vs layout vs preset".
  *

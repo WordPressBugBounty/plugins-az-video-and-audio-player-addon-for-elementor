@@ -175,6 +175,15 @@ class Player_Shortcode {
             $config['portrait_max_height'] = $per_player_max_h;
         }
 
+        // Per-player Max Width + Alignment (empty width = fill the space).
+        // Saved players only: playlists build their config elsewhere and
+        // never read these keys. The renderer validates both before use.
+        $per_player_max_w = Metaboxes::get_field_value($post_id, '_max_width');
+        if (!empty($per_player_max_w)) {
+            $config['max_width']    = $per_player_max_w;
+            $config['player_align'] = Metaboxes::get_field_value($post_id, '_player_align');
+        }
+
         // Per-player controls (empty array means inherit from global)
         // If empty array or not set, controls will inherit from global/defaults via Config_Merger
         $per_player_controls = Metaboxes::get_field_value($post_id, '_controls');

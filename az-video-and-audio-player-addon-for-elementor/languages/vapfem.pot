@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv2.
 msgid ""
 msgstr ""
-"Project-Id-Version: Lean Player - Video and Audio Player with Playlist for WordPress, Elementor and Gutenberg 3.3.0\n"
+"Project-Id-Version: Lean Player - Video and Audio Player with Playlist for WordPress, Elementor and Gutenberg 3.6.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/az-video-and-audio-player-addon-for-elementor\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-08-20T11:38:08+00:00\n"
+"POT-Creation-Date: 2026-12-08T07:08:15+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.8.1\n"
 "X-Domain: vapfem\n"
@@ -44,7 +44,7 @@ msgid "You are not allowed to create playlists."
 msgstr ""
 
 #: includes/admin-new/ajax-actions.php:244
-#: includes/admin-new/ajax-actions.php:471
+#: includes/admin-new/ajax-actions.php:533
 #: includes/admin/class-settings-page.php:115
 msgid "Untitled Playlist"
 msgstr ""
@@ -54,7 +54,7 @@ msgid "Could not create the playlist. Please try again."
 msgstr ""
 
 #: includes/admin-new/ajax-actions.php:283
-#: includes/admin-new/ajax-actions.php:460
+#: includes/admin-new/ajax-actions.php:522
 msgid "You are not allowed to save this."
 msgstr ""
 
@@ -63,7 +63,7 @@ msgid "You are not allowed to edit this player."
 msgstr ""
 
 #: includes/admin-new/ajax-actions.php:294
-#: includes/admin/class-settings-page.php:215
+#: includes/admin/class-settings-page.php:219
 msgid "Untitled Player"
 msgstr ""
 
@@ -79,97 +79,101 @@ msgstr ""
 msgid "Player published."
 msgstr ""
 
-#: includes/admin-new/ajax-actions.php:466
+#: includes/admin-new/ajax-actions.php:464
+msgid "Permission denied."
+msgstr ""
+
+#: includes/admin-new/ajax-actions.php:528
 msgid "You are not allowed to edit this playlist."
 msgstr ""
 
-#: includes/admin-new/ajax-actions.php:523
+#: includes/admin-new/ajax-actions.php:585
 msgid "Playlist saved."
 msgstr ""
 
-#: includes/admin-new/ajax-actions.php:525
+#: includes/admin-new/ajax-actions.php:587
 msgid "Playlist updated."
 msgstr ""
 
-#: includes/admin-new/ajax-actions.php:527
+#: includes/admin-new/ajax-actions.php:589
 msgid "Playlist published."
 msgstr ""
 
-#: includes/admin-new/ajax-actions.php:679
-#: includes/admin-new/ajax-actions.php:701
+#: includes/admin-new/ajax-actions.php:750
+#: includes/admin-new/ajax-actions.php:772
 msgid "player"
 msgstr ""
 
-#: includes/admin-new/ajax-actions.php:680
-#: includes/admin-new/ajax-actions.php:702
+#: includes/admin-new/ajax-actions.php:751
+#: includes/admin-new/ajax-actions.php:773
 msgid "players"
 msgstr ""
 
-#: includes/admin-new/ajax-actions.php:681
+#: includes/admin-new/ajax-actions.php:752
 msgid "Move the selected players to the Trash?"
 msgstr ""
 
-#: includes/admin-new/ajax-actions.php:682
+#: includes/admin-new/ajax-actions.php:753
 msgid "Permanently delete the selected players? This cannot be undone."
 msgstr ""
 
-#: includes/admin-new/ajax-actions.php:683
-#: includes/admin-new/ajax-actions.php:705
+#: includes/admin-new/ajax-actions.php:754
+#: includes/admin-new/ajax-actions.php:776
 msgid "Select at least one player first."
 msgstr ""
 
-#: includes/admin-new/ajax-actions.php:684
+#: includes/admin-new/ajax-actions.php:755
 msgid "Nothing was updated. You may not have permission to edit those players."
 msgstr ""
 
-#: includes/admin-new/ajax-actions.php:703
+#: includes/admin-new/ajax-actions.php:774
 msgid "Move this player to the Trash?"
 msgstr ""
 
-#: includes/admin-new/ajax-actions.php:704
+#: includes/admin-new/ajax-actions.php:775
 msgid "Permanently delete this player? This cannot be undone."
 msgstr ""
 
-#: includes/admin-new/ajax-actions.php:706
+#: includes/admin-new/ajax-actions.php:777
 msgid "Nothing was updated. You may not have permission to edit this player."
 msgstr ""
 
-#: includes/admin-new/ajax-actions.php:712
-#: includes/admin-new/ajax-actions.php:727
+#: includes/admin-new/ajax-actions.php:783
+#: includes/admin-new/ajax-actions.php:798
 msgid "playlist"
 msgstr ""
 
-#: includes/admin-new/ajax-actions.php:713
-#: includes/admin-new/ajax-actions.php:728
+#: includes/admin-new/ajax-actions.php:784
+#: includes/admin-new/ajax-actions.php:799
 msgid "playlists"
 msgstr ""
 
-#: includes/admin-new/ajax-actions.php:714
+#: includes/admin-new/ajax-actions.php:785
 msgid "Move the selected playlists to the Trash?"
 msgstr ""
 
-#: includes/admin-new/ajax-actions.php:715
+#: includes/admin-new/ajax-actions.php:786
 msgid "Permanently delete the selected playlists? This cannot be undone."
 msgstr ""
 
-#: includes/admin-new/ajax-actions.php:716
-#: includes/admin-new/ajax-actions.php:731
+#: includes/admin-new/ajax-actions.php:787
+#: includes/admin-new/ajax-actions.php:802
 msgid "Select at least one playlist first."
 msgstr ""
 
-#: includes/admin-new/ajax-actions.php:717
+#: includes/admin-new/ajax-actions.php:788
 msgid "Nothing was updated. You may not have permission to edit those playlists."
 msgstr ""
 
-#: includes/admin-new/ajax-actions.php:729
+#: includes/admin-new/ajax-actions.php:800
 msgid "Move this playlist to the Trash?"
 msgstr ""
 
-#: includes/admin-new/ajax-actions.php:730
+#: includes/admin-new/ajax-actions.php:801
 msgid "Permanently delete this playlist? This cannot be undone."
 msgstr ""
 
-#: includes/admin-new/ajax-actions.php:732
+#: includes/admin-new/ajax-actions.php:803
 msgid "Nothing was updated. You may not have permission to edit this playlist."
 msgstr ""
 
@@ -203,12 +207,12 @@ msgid "Private"
 msgstr ""
 
 #: includes/admin-new/class-all-players-data.php:34
-#: includes/admin-new/config/player-edit-source-tabs.php:35
+#: includes/admin-new/config/player-edit-source-tabs.php:76
 #: includes/admin-new/config/playlist-edit-sections.php:147
 #: includes/admin-new/html-all-players-new-page.php:67
 #: includes/admin-new/html-all-playlists-new-page.php:68
 #: includes/class-metaboxes.php:35
-#: includes/functions-player.php:359
+#: includes/functions-player.php:574
 #: includes/libs/lex-settings-new/config/tabs/all-options.php:194
 msgid "Audio"
 msgstr ""
@@ -217,7 +221,7 @@ msgstr ""
 #: includes/admin-new/html-all-players-new-page.php:66
 #: includes/admin-new/html-all-playlists-new-page.php:67
 #: includes/class-metaboxes.php:34
-#: includes/functions-player.php:361
+#: includes/functions-player.php:576
 #: includes/libs/lex-settings-new/config/tabs/all-options.php:126
 #: includes/libs/lex-settings-new/config/tabs/all-options.php:132
 #: includes/libs/lex-settings-new/config/tabs/all-options.php:138
@@ -238,21 +242,22 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: includes/admin-new/config/player-edit-sections.php:34
-#: includes/admin-new/config/player-edit-sections.php:145
-#: includes/admin-new/config/player-edit-sections.php:148
+#: includes/admin-new/config/player-edit-sections.php:156
+#: includes/admin-new/config/player-edit-sections.php:159
 msgid "Inherit"
 msgstr ""
 
 #: includes/admin-new/config/player-edit-sections.php:34
-#: includes/admin-new/config/player-edit-sections.php:135
-#: includes/admin-new/config/playlist-edit-sections.php:214
+#: includes/admin-new/config/player-edit-sections.php:146
 #: includes/admin-new/config/playlist-edit-sections.php:216
-#: includes/admin-new/config/playlist-edit-sections.php:219
-#: includes/admin-new/config/playlist-edit-sections.php:224
-#: includes/admin-new/config/playlist-edit-sections.php:225
+#: includes/admin-new/config/playlist-edit-sections.php:218
+#: includes/admin-new/config/playlist-edit-sections.php:221
 #: includes/admin-new/config/playlist-edit-sections.php:226
 #: includes/admin-new/config/playlist-edit-sections.php:227
-#: includes/admin-new/config/playlist-edit-sections.php:251
+#: includes/admin-new/config/playlist-edit-sections.php:228
+#: includes/admin-new/config/playlist-edit-sections.php:229
+#: includes/admin-new/config/playlist-edit-sections.php:253
+#: includes/admin-new/config/playlist-edit-sections.php:266
 #: includes/class-metaboxes.php:157
 #: includes/class-metaboxes.php:168
 #: includes/class-metaboxes.php:179
@@ -263,55 +268,57 @@ msgstr ""
 #: includes/class-metaboxes.php:298
 #: includes/class-metaboxes.php:310
 #: includes/class-metaboxes.php:323
-#: includes/class-metaboxes.php:344
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:137
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:154
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:171
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:188
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:222
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:239
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:256
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:346
-#: includes/elementor/widgets/video-player/trait-content-controls.php:112
-#: includes/elementor/widgets/video-player/trait-content-controls.php:255
-#: includes/elementor/widgets/video-player/trait-content-controls.php:272
-#: includes/elementor/widgets/video-player/trait-content-controls.php:289
-#: includes/elementor/widgets/video-player/trait-content-controls.php:346
-#: includes/elementor/widgets/video-player/trait-content-controls.php:380
-#: includes/elementor/widgets/video-player/trait-content-controls.php:397
-#: includes/elementor/widgets/video-player/trait-content-controls.php:415
-#: includes/elementor/widgets/video-player/trait-content-controls.php:432
-#: includes/elementor/widgets/video-player/trait-content-controls.php:449
-#: includes/elementor/widgets/video-player/trait-content-controls.php:466
-#: includes/elementor/widgets/video-player/trait-content-controls.php:485
-#: includes/elementor/widgets/video-player/trait-content-controls.php:568
-#: includes/elementor/widgets/video-player/trait-content-controls.php:639
+#: includes/class-metaboxes.php:368
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:141
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:158
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:175
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:192
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:226
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:243
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:260
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:395
+#: includes/elementor/widgets/video-player/trait-content-controls.php:144
+#: includes/elementor/widgets/video-player/trait-content-controls.php:287
+#: includes/elementor/widgets/video-player/trait-content-controls.php:304
+#: includes/elementor/widgets/video-player/trait-content-controls.php:321
+#: includes/elementor/widgets/video-player/trait-content-controls.php:378
+#: includes/elementor/widgets/video-player/trait-content-controls.php:412
+#: includes/elementor/widgets/video-player/trait-content-controls.php:429
+#: includes/elementor/widgets/video-player/trait-content-controls.php:447
+#: includes/elementor/widgets/video-player/trait-content-controls.php:464
+#: includes/elementor/widgets/video-player/trait-content-controls.php:481
+#: includes/elementor/widgets/video-player/trait-content-controls.php:498
+#: includes/elementor/widgets/video-player/trait-content-controls.php:517
+#: includes/elementor/widgets/video-player/trait-content-controls.php:600
+#: includes/elementor/widgets/video-player/trait-content-controls.php:718
 #: includes/libs/lex-settings-new/config/tabs/settings.php:97
 #: includes/libs/lex-settings-new/config/tabs/settings.php:107
 #: includes/libs/lex-settings-new/config/tabs/settings.php:123
 #: includes/libs/lex-settings-new/config/tabs/settings.php:139
-#: includes/libs/lex-settings-new/config/tabs/settings.php:180
-#: includes/libs/lex-settings-new/config/tabs/settings.php:280
-#: includes/libs/lex-settings-new/config/tabs/settings.php:290
-#: includes/libs/lex-settings-new/config/tabs/settings.php:318
-#: includes/libs/lex-settings-new/config/tabs/settings.php:326
-#: includes/libs/lex-settings-new/config/tabs/settings.php:336
-#: includes/libs/lex-settings-new/config/tabs/settings.php:346
-#: includes/libs/lex-settings-new/config/tabs/settings.php:368
-#: includes/libs/lex-settings-new/config/tabs/settings.php:375
+#: includes/libs/lex-settings-new/config/tabs/settings.php:155
+#: includes/libs/lex-settings-new/config/tabs/settings.php:199
+#: includes/libs/lex-settings-new/config/tabs/settings.php:299
+#: includes/libs/lex-settings-new/config/tabs/settings.php:309
+#: includes/libs/lex-settings-new/config/tabs/settings.php:337
+#: includes/libs/lex-settings-new/config/tabs/settings.php:345
+#: includes/libs/lex-settings-new/config/tabs/settings.php:355
+#: includes/libs/lex-settings-new/config/tabs/settings.php:365
+#: includes/libs/lex-settings-new/config/tabs/settings.php:387
+#: includes/libs/lex-settings-new/config/tabs/settings.php:394
 msgid "Yes"
 msgstr ""
 
 #: includes/admin-new/config/player-edit-sections.php:34
-#: includes/admin-new/config/player-edit-sections.php:135
-#: includes/admin-new/config/playlist-edit-sections.php:214
+#: includes/admin-new/config/player-edit-sections.php:146
 #: includes/admin-new/config/playlist-edit-sections.php:216
-#: includes/admin-new/config/playlist-edit-sections.php:219
-#: includes/admin-new/config/playlist-edit-sections.php:224
-#: includes/admin-new/config/playlist-edit-sections.php:225
+#: includes/admin-new/config/playlist-edit-sections.php:218
+#: includes/admin-new/config/playlist-edit-sections.php:221
 #: includes/admin-new/config/playlist-edit-sections.php:226
 #: includes/admin-new/config/playlist-edit-sections.php:227
-#: includes/admin-new/config/playlist-edit-sections.php:251
+#: includes/admin-new/config/playlist-edit-sections.php:228
+#: includes/admin-new/config/playlist-edit-sections.php:229
+#: includes/admin-new/config/playlist-edit-sections.php:253
+#: includes/admin-new/config/playlist-edit-sections.php:266
 #: includes/class-metaboxes.php:158
 #: includes/class-metaboxes.php:169
 #: includes/class-metaboxes.php:180
@@ -322,29 +329,29 @@ msgstr ""
 #: includes/class-metaboxes.php:299
 #: includes/class-metaboxes.php:311
 #: includes/class-metaboxes.php:324
-#: includes/class-metaboxes.php:345
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:138
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:155
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:172
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:189
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:223
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:240
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:257
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:347
-#: includes/elementor/widgets/video-player/trait-content-controls.php:113
-#: includes/elementor/widgets/video-player/trait-content-controls.php:256
-#: includes/elementor/widgets/video-player/trait-content-controls.php:273
-#: includes/elementor/widgets/video-player/trait-content-controls.php:290
-#: includes/elementor/widgets/video-player/trait-content-controls.php:347
-#: includes/elementor/widgets/video-player/trait-content-controls.php:381
-#: includes/elementor/widgets/video-player/trait-content-controls.php:398
-#: includes/elementor/widgets/video-player/trait-content-controls.php:416
-#: includes/elementor/widgets/video-player/trait-content-controls.php:433
-#: includes/elementor/widgets/video-player/trait-content-controls.php:450
-#: includes/elementor/widgets/video-player/trait-content-controls.php:467
-#: includes/elementor/widgets/video-player/trait-content-controls.php:486
-#: includes/elementor/widgets/video-player/trait-content-controls.php:569
-#: includes/elementor/widgets/video-player/trait-content-controls.php:640
+#: includes/class-metaboxes.php:369
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:142
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:159
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:176
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:193
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:227
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:244
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:261
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:396
+#: includes/elementor/widgets/video-player/trait-content-controls.php:145
+#: includes/elementor/widgets/video-player/trait-content-controls.php:288
+#: includes/elementor/widgets/video-player/trait-content-controls.php:305
+#: includes/elementor/widgets/video-player/trait-content-controls.php:322
+#: includes/elementor/widgets/video-player/trait-content-controls.php:379
+#: includes/elementor/widgets/video-player/trait-content-controls.php:413
+#: includes/elementor/widgets/video-player/trait-content-controls.php:430
+#: includes/elementor/widgets/video-player/trait-content-controls.php:448
+#: includes/elementor/widgets/video-player/trait-content-controls.php:465
+#: includes/elementor/widgets/video-player/trait-content-controls.php:482
+#: includes/elementor/widgets/video-player/trait-content-controls.php:499
+#: includes/elementor/widgets/video-player/trait-content-controls.php:518
+#: includes/elementor/widgets/video-player/trait-content-controls.php:601
+#: includes/elementor/widgets/video-player/trait-content-controls.php:719
 msgid "No"
 msgstr ""
 
@@ -361,121 +368,197 @@ msgstr ""
 msgid "Custom Preset"
 msgstr ""
 
-#: includes/admin-new/config/player-edit-sections.php:103
-#: includes/libs/lex-settings-new/config/tabs/settings.php:363
+#: includes/admin-new/config/player-edit-sections.php:108
+msgid "Source"
+msgstr ""
+
+#: includes/admin-new/config/player-edit-sections.php:109
+#: includes/libs/lex-settings-new/config/tabs/settings.php:382
 msgid "General"
 msgstr ""
 
-#: includes/admin-new/config/player-edit-sections.php:105
+#: includes/admin-new/config/player-edit-sections.php:111
 #: includes/libs/lex-settings-new/config/tabs/settings.php:31
 msgid "Layout & Branding"
 msgstr ""
 
-#: includes/admin-new/config/player-edit-sections.php:111
+#: includes/admin-new/config/player-edit-sections.php:117
 #: includes/admin-new/config/playlist-edit-sections.php:148
 #: includes/libs/lex-settings-new/config/tabs/settings.php:78
 msgid "Behavior"
 msgstr ""
 
-#: includes/admin-new/config/player-edit-sections.php:112
+#: includes/admin-new/config/player-edit-sections.php:118
 msgid "Advanced"
 msgstr ""
 
-#: includes/admin-new/config/player-edit-sections.php:113
+#: includes/admin-new/config/player-edit-sections.php:119
+#: includes/admin-new/config/playlist-edit-sections.php:149
+msgid "Access"
+msgstr ""
+
+#: includes/admin-new/config/player-edit-sections.php:120
+#: includes/admin-new/config/playlist-edit-sections.php:150
+msgid "Button Link & Popup"
+msgstr ""
+
+#: includes/admin-new/config/player-edit-sections.php:121
 msgid "Timestamp Link Shortcode"
 msgstr ""
 
-#: includes/admin-new/config/player-edit-sections.php:148
+#: includes/admin-new/config/player-edit-sections.php:159
 msgid "Remaining"
 msgstr ""
 
-#: includes/admin-new/config/player-edit-sections.php:148
+#: includes/admin-new/config/player-edit-sections.php:159
 msgid "Elapsed"
 msgstr ""
 
-#: includes/admin-new/config/player-edit-sections.php:153
-#: includes/class-metaboxes.php:356
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:295
-#: includes/elementor/widgets/video-player/trait-content-controls.php:551
-#: includes/libs/lex-settings-new/config/tabs/settings.php:168
+#: includes/admin-new/config/player-edit-sections.php:164
+#: includes/class-metaboxes.php:380
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:299
+#: includes/elementor/widgets/video-player/trait-content-controls.php:583
+#: includes/libs/lex-settings-new/config/tabs/settings.php:187
 msgid "Metadata (Recommended)"
 msgstr ""
 
-#: includes/admin-new/config/player-edit-sections.php:153
-#: includes/class-metaboxes.php:357
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:296
-#: includes/elementor/widgets/video-player/trait-content-controls.php:552
-#: includes/libs/lex-settings-new/config/tabs/settings.php:169
+#: includes/admin-new/config/player-edit-sections.php:164
+#: includes/class-metaboxes.php:381
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:300
+#: includes/elementor/widgets/video-player/trait-content-controls.php:584
+#: includes/libs/lex-settings-new/config/tabs/settings.php:188
 msgid "None"
 msgstr ""
 
-#: includes/admin-new/config/player-edit-sections.php:153
-#: includes/class-metaboxes.php:358
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:297
-#: includes/elementor/widgets/video-player/trait-content-controls.php:553
+#: includes/admin-new/config/player-edit-sections.php:164
+#: includes/class-metaboxes.php:382
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:301
+#: includes/elementor/widgets/video-player/trait-content-controls.php:585
 #: includes/libs/lex-settings-new/config/tabs/all-options.php:176
-#: includes/libs/lex-settings-new/config/tabs/settings.php:170
+#: includes/libs/lex-settings-new/config/tabs/settings.php:189
 msgid "Auto"
 msgstr ""
 
-#: includes/admin-new/config/player-edit-source-tabs.php:14
+#: includes/admin-new/config/player-edit-source-tabs.php:31
 #: includes/admin-new/html-all-players-new-page.php:72
 msgid "Media Library"
 msgstr ""
 
-#: includes/admin-new/config/player-edit-source-tabs.php:19
+#: includes/admin-new/config/player-edit-source-tabs.php:39
 #: includes/admin-new/html-all-players-new-page.php:70
-#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:268
-#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:292
+#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:299
+#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:323
 #: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:45
 #: includes/class-metaboxes.php:70
-#: includes/functions-player.php:392
-#: includes/functions-player.php:408
-#: includes/functions-player.php:758
+#: includes/functions-player.php:607
+#: includes/functions-player.php:625
+#: includes/functions-player.php:1111
 #: includes/libs/lex-settings-new/config/tabs/quick-start.php:59
 #: includes/libs/lex-settings-new/config/tabs/video-player.php:35
 msgid "YouTube"
 msgstr ""
 
-#: includes/admin-new/config/player-edit-source-tabs.php:21
+#: includes/admin-new/config/player-edit-source-tabs.php:41
 #: includes/class-metaboxes.php:79
 msgid "YouTube URL or ID"
 msgstr ""
 
-#: includes/admin-new/config/player-edit-source-tabs.php:23
+#: includes/admin-new/config/player-edit-source-tabs.php:43
 msgid "Paste a YouTube link or 11-character video ID."
 msgstr ""
 
-#: includes/admin-new/config/player-edit-source-tabs.php:27
+#: includes/admin-new/config/player-edit-source-tabs.php:51
+msgid "YouTube Shorts"
+msgstr ""
+
+#: includes/admin-new/config/player-edit-source-tabs.php:53
+msgid "YouTube Shorts URL"
+msgstr ""
+
+#: includes/admin-new/config/player-edit-source-tabs.php:55
+msgid "Paste a youtube.com/shorts/... link."
+msgstr ""
+
+#: includes/admin-new/config/player-edit-source-tabs.php:64
 #: includes/admin-new/html-all-players-new-page.php:71
-#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:269
-#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:293
+#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:300
+#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:324
 #: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:46
 #: includes/class-metaboxes.php:71
-#: includes/elementor/widgets/video-player/trait-content-controls.php:55
-#: includes/functions-player.php:394
-#: includes/functions-player.php:765
+#: includes/elementor/widgets/video-player/trait-content-controls.php:60
+#: includes/functions-player.php:609
+#: includes/functions-player.php:1118
 #: includes/libs/lex-settings-new/config/tabs/quick-start.php:81
 #: includes/libs/lex-settings-new/config/tabs/video-player.php:40
 msgid "Vimeo"
 msgstr ""
 
-#: includes/admin-new/config/player-edit-source-tabs.php:29
+#: includes/admin-new/config/player-edit-source-tabs.php:66
 #: includes/class-metaboxes.php:86
 msgid "Vimeo URL or ID"
 msgstr ""
 
-#: includes/admin-new/config/player-edit-source-tabs.php:31
+#: includes/admin-new/config/player-edit-source-tabs.php:68
 msgid "Paste a Vimeo link or numeric video ID."
 msgstr ""
 
-#: includes/admin-new/config/player-edit-source-tabs.php:37
+#: includes/admin-new/config/player-edit-source-tabs.php:78
+#: includes/admin-new/partials/edit/player/edit-section-source.php:51
 #: includes/class-metaboxes.php:146
 msgid "Audio URL"
 msgstr ""
 
-#: includes/admin-new/config/player-edit-source-tabs.php:39
+#: includes/admin-new/config/player-edit-source-tabs.php:80
 msgid "Paste a direct audio file URL (MP3, WAV, or OGG)."
+msgstr ""
+
+#: includes/admin-new/config/player-edit-source-tabs.php:88
+msgid "Audio Stream"
+msgstr ""
+
+#: includes/admin-new/config/player-edit-source-tabs.php:90
+msgid "Live Stream URL"
+msgstr ""
+
+#: includes/admin-new/config/player-edit-source-tabs.php:92
+msgid "Paste a radio stream URL. Icecast, Shoutcast and any other server with a direct stream URL all work. On an HTTPS site the stream URL must be HTTPS too, or the browser will block it."
+msgstr ""
+
+#: includes/admin-new/config/player-edit-source-tabs.php:108
+#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:250
+#: includes/elementor/widgets/video-player/trait-content-controls.php:62
+#: includes/libs/lex-settings-new/config/tabs/settings.php:647
+msgid "Bunny Stream"
+msgstr ""
+
+#: includes/admin-new/config/player-edit-source-tabs.php:110
+#: includes/admin-new/partials/edit/player/edit-section-source.php:54
+#: includes/elementor/widgets/video-player/trait-content-controls.php:120
+msgid "Bunny Stream link"
+msgstr ""
+
+#: includes/admin-new/config/player-edit-source-tabs.php:112
+msgid "Paste a Bunny Stream link, or press Browse to pick a video."
+msgstr ""
+
+#: includes/admin-new/config/player-edit-source-tabs.php:113
+#: includes/admin-new/config/player-edit-source-tabs.php:126
+msgid "Browse"
+msgstr ""
+
+#: includes/admin-new/config/player-edit-source-tabs.php:121
+#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:249
+#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:250
+#: includes/libs/lex-settings-new/config/tabs/settings.php:655
+msgid "Bunny Storage"
+msgstr ""
+
+#: includes/admin-new/config/player-edit-source-tabs.php:123
+msgid "Bunny Storage file link"
+msgstr ""
+
+#: includes/admin-new/config/player-edit-source-tabs.php:125
+msgid "Paste a link to a file on your Bunny CDN address, or press Browse to pick one."
 msgstr ""
 
 #: includes/admin-new/config/playlist-edit-sections.php:127
@@ -499,81 +582,85 @@ msgstr ""
 msgid "Item Display"
 msgstr ""
 
-#: includes/admin-new/config/playlist-edit-sections.php:155
+#: includes/admin-new/config/playlist-edit-sections.php:157
+#: includes/functions-player.php:200
 msgid "Right"
 msgstr ""
 
-#: includes/admin-new/config/playlist-edit-sections.php:156
+#: includes/admin-new/config/playlist-edit-sections.php:158
+#: includes/functions-player.php:198
 msgid "Left"
 msgstr ""
 
-#: includes/admin-new/config/playlist-edit-sections.php:157
+#: includes/admin-new/config/playlist-edit-sections.php:159
 msgid "Bottom"
 msgstr ""
 
-#: includes/admin-new/config/playlist-edit-sections.php:158
+#: includes/admin-new/config/playlist-edit-sections.php:160
 msgid "Top"
 msgstr ""
 
-#: includes/admin-new/config/playlist-edit-sections.php:167
+#: includes/admin-new/config/playlist-edit-sections.php:169
 msgid "List"
 msgstr ""
 
-#: includes/admin-new/config/playlist-edit-sections.php:167
+#: includes/admin-new/config/playlist-edit-sections.php:169
 msgid "Grid"
 msgstr ""
 
-#: includes/admin-new/config/playlist-edit-sections.php:175
+#: includes/admin-new/config/playlist-edit-sections.php:177
 msgid "Sync"
 msgstr ""
 
-#: includes/admin-new/config/playlist-edit-sections.php:175
+#: includes/admin-new/config/playlist-edit-sections.php:177
 msgid "Fixed"
 msgstr ""
 
-#: includes/admin-new/config/playlist-edit-sections.php:194
+#: includes/admin-new/config/playlist-edit-sections.php:196
 #: includes/admin-new/html-playlist-edit-new-page.php:119
 msgid "Light"
 msgstr ""
 
-#: includes/admin-new/config/playlist-edit-sections.php:194
+#: includes/admin-new/config/playlist-edit-sections.php:196
 #: includes/admin-new/html-playlist-edit-new-page.php:124
 msgid "Dark"
 msgstr ""
 
-#: includes/admin-new/config/playlist-edit-sections.php:206
+#: includes/admin-new/config/playlist-edit-sections.php:208
 msgid "Solid (use skin color)"
 msgstr ""
 
-#: includes/admin-new/config/playlist-edit-sections.php:206
+#: includes/admin-new/config/playlist-edit-sections.php:208
 msgid "Custom gradient"
 msgstr ""
 
-#: includes/admin-new/config/playlist-edit-sections.php:222
+#: includes/admin-new/config/playlist-edit-sections.php:224
+#: includes/functions-player.php:181
 msgid "16:9 (Widescreen)"
 msgstr ""
 
-#: includes/admin-new/config/playlist-edit-sections.php:222
+#: includes/admin-new/config/playlist-edit-sections.php:224
+#: includes/functions-player.php:183
 msgid "1:1 (Square)"
 msgstr ""
 
-#: includes/admin-new/config/playlist-edit-sections.php:236
+#: includes/admin-new/config/playlist-edit-sections.php:238
 msgid "Active item only"
 msgstr ""
 
-#: includes/admin-new/config/playlist-edit-sections.php:237
+#: includes/admin-new/config/playlist-edit-sections.php:239
 msgid "Always"
 msgstr ""
 
-#: includes/admin-new/config/playlist-edit-sections.php:238
+#: includes/admin-new/config/playlist-edit-sections.php:240
 msgid "Hidden"
 msgstr ""
 
-#: includes/admin-new/config/playlist-edit-sections.php:247
+#: includes/admin-new/config/playlist-edit-sections.php:249
 msgid "Compact"
 msgstr ""
 
-#: includes/admin-new/config/playlist-edit-sections.php:247
+#: includes/admin-new/config/playlist-edit-sections.php:249
 msgid "Large"
 msgstr ""
 
@@ -636,8 +723,8 @@ msgid "MEDIA TYPE"
 msgstr ""
 
 #: includes/admin-new/html-all-players-new-page.php:73
-#: includes/functions-player.php:380
-#: includes/functions-player.php:402
+#: includes/functions-player.php:595
+#: includes/functions-player.php:619
 msgid "External File"
 msgstr ""
 
@@ -687,6 +774,7 @@ msgstr ""
 #: includes/admin-new/html-player-edit-new-page.php:15
 #: includes/admin/class-menu.php:375
 #: includes/class-custom-posts.php:48
+#: includes/elementor/widgets/trait-saved-player-extras.php:23
 msgid "Edit Player"
 msgstr ""
 
@@ -710,15 +798,15 @@ msgstr ""
 msgid "Publish"
 msgstr ""
 
-#: includes/admin-new/html-player-edit-new-page.php:74
+#: includes/admin-new/html-player-edit-new-page.php:82
 msgid "PASTE A MEDIA URL"
 msgstr ""
 
-#: includes/admin-new/html-player-edit-new-page.php:76
-msgid "Paste a YouTube, Vimeo, or direct video/audio link, we'll detect the source automatically."
+#: includes/admin-new/html-player-edit-new-page.php:84
+msgid "Paste a YouTube or Vimeo link, a link to a video or audio file, an audio stream URL, or a Bunny Stream link (Pro). We'll detect the source automatically."
 msgstr ""
 
-#: includes/admin-new/html-player-edit-new-page.php:90
+#: includes/admin-new/html-player-edit-new-page.php:98
 #: includes/admin-new/html-playlist-edit-new-page.php:114
 #: includes/class-player-preview.php:49
 msgid "Live Preview"
@@ -740,6 +828,7 @@ msgstr ""
 #: includes/admin-new/html-playlist-edit-new-page.php:38
 #: includes/admin/class-menu.php:379
 #: includes/class-custom-posts.php:128
+#: includes/elementor/widgets/playlist/trait-content-controls.php:29
 msgid "Edit Playlist"
 msgstr ""
 
@@ -749,9 +838,109 @@ msgid "Add New Playlist"
 msgstr ""
 
 #: includes/admin-new/html-playlist-edit-new-page.php:176
-#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:391
+#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:422
 #: includes/class-live-preview-ajax.php:198
 msgid "Add Track"
+msgstr ""
+
+#: includes/admin-new/partials/edit/common/edit-access-box.php:62
+msgid "Who can watch"
+msgstr ""
+
+#: includes/admin-new/partials/edit/common/edit-access-box.php:68
+#: includes/admin-new/partials/edit/common/edit-button-link-box.php:62
+#: includes/admin-new/partials/edit/common/edit-button-link-box.php:93
+#: includes/admin-new/partials/edit/common/edit-layout-grid.php:65
+#: includes/admin-new/partials/edit/player/edit-section-behavior.php:115
+#: includes/admin-new/partials/edit/player/edit-section-layout-branding.php:36
+#: includes/admin-new/partials/edit/playlist/edit-section-playlist-appearance.php:46
+#: includes/admin-new/partials/edit/playlist/edit-section-playlist-appearance.php:97
+#: includes/admin-new/partials/edit/playlist/edit-section-playlist-audio.php:31
+#: includes/admin-new/partials/edit/playlist/edit-section-playlist-items.php:95
+#: includes/admin-new/partials/edit/playlist/edit-section-playlist-layout.php:60
+#: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:81
+msgid "PRO"
+msgstr ""
+
+#: includes/admin-new/partials/edit/common/edit-access-box.php:79
+msgid "Limit to roles"
+msgstr ""
+
+#: includes/admin-new/partials/edit/common/edit-access-box.php:80
+msgid "Leave all unticked to allow any logged-in user. Using a membership plugin? Tick the role it gives your members."
+msgstr ""
+
+#: includes/admin-new/partials/edit/common/edit-access-box.php:103
+msgid "Install Paid Memberships Pro or MemberPress to pick levels here. Using a different membership plugin? Choose \"Logged-in users\" and tick your members' role."
+msgstr ""
+
+#: includes/admin-new/partials/edit/common/edit-access-box.php:109
+msgid "Tick who can watch."
+msgstr ""
+
+#: includes/admin-new/partials/edit/common/edit-access-box.php:113
+msgid "No levels yet. Add one in your membership plugin first."
+msgstr ""
+
+#: includes/admin-new/partials/edit/common/edit-access-box.php:126
+msgid "Password"
+msgstr ""
+
+#: includes/admin-new/partials/edit/common/edit-access-box.php:130
+msgid "Enter a password"
+msgstr ""
+
+#: includes/admin-new/partials/edit/common/edit-access-box.php:134
+msgid "Visitors who enter it can watch in that browser for 10 days. Changing it locks everyone out again."
+msgstr ""
+
+#: includes/admin-new/partials/edit/common/edit-access-box.php:141
+msgid "This setting covers the whole playlist. To lock only some videos or tracks, open that player and change its own \"Who can watch\". Locked ones show a lock icon in Playlist Items."
+msgstr ""
+
+#: includes/admin-new/partials/edit/common/edit-access-box.php:145
+msgid "This applies everywhere this player is shown, including inside playlists. Site admins and editors can always watch."
+msgstr ""
+
+#: includes/admin-new/partials/edit/common/edit-button-link-box.php:26
+msgid "Button link copied!"
+msgstr ""
+
+#: includes/admin-new/partials/edit/common/edit-button-link-box.php:27
+msgid "Share link copied!"
+msgstr ""
+
+#: includes/admin-new/partials/edit/common/edit-button-link-box.php:37
+msgid "Watch the series"
+msgstr ""
+
+#: includes/admin-new/partials/edit/common/edit-button-link-box.php:37
+msgid "Watch"
+msgstr ""
+
+#: includes/admin-new/partials/edit/common/edit-button-link-box.php:44
+#: includes/libs/lex-settings-new/config/tabs/settings.php:541
+msgid "Button Link"
+msgstr ""
+
+#: includes/admin-new/partials/edit/common/edit-button-link-box.php:56
+msgid "Add this link to any button on your site. If this player is already on the page, clicking the button scrolls down to it and plays. If not, it pops open in a window right there. You can also share this link directly - whoever opens it lands right on the player."
+msgstr ""
+
+#: includes/admin-new/partials/edit/common/edit-button-link-box.php:69
+msgid "Paste into any button's link field."
+msgstr ""
+
+#: includes/admin-new/partials/edit/common/edit-button-link-box.php:88
+msgid "Popup Shortcode"
+msgstr ""
+
+#: includes/admin-new/partials/edit/common/edit-button-link-box.php:99
+msgid "Shows a button that opens this in a popup. Works even with Button Links turned off. Add button=\"outline\" or button=\"plain\" to change its look, or wrap an image to use it as the button."
+msgstr ""
+
+#: includes/admin-new/partials/edit/common/edit-button-link-box.php:108
+msgid "Popup shortcode copied!"
 msgstr ""
 
 #: includes/admin-new/partials/edit/common/edit-field-code.php:24
@@ -781,7 +970,7 @@ msgid "Copy"
 msgstr ""
 
 #: includes/admin-new/partials/edit/common/edit-footer.php:50
-#: includes/admin-new/partials/edit/common/edit-topbar.php:124
+#: includes/admin-new/partials/edit/common/edit-topbar.php:127
 #: includes/admin-new/partials/list/list-bulk-bar.php:52
 #: includes/admin-new/partials/list/player-row.php:174
 #: includes/admin-new/partials/list/playlist-row.php:152
@@ -793,24 +982,13 @@ msgid "Save Draft"
 msgstr ""
 
 #: includes/admin-new/partials/edit/common/edit-footer.php:61
-#: includes/admin-new/partials/edit/common/edit-topbar.php:93
+#: includes/admin-new/partials/edit/common/edit-topbar.php:96
 msgid "Saving is not wired up on this screen yet."
 msgstr ""
 
 #: includes/admin-new/partials/edit/common/edit-layout-grid.php:60
 #: includes/libs/lex-settings-new/config/tabs/settings.php:50
 msgid "Player Layout"
-msgstr ""
-
-#: includes/admin-new/partials/edit/common/edit-layout-grid.php:65
-#: includes/admin-new/partials/edit/player/edit-section-behavior.php:102
-#: includes/admin-new/partials/edit/player/edit-section-layout-branding.php:36
-#: includes/admin-new/partials/edit/playlist/edit-section-playlist-appearance.php:46
-#: includes/admin-new/partials/edit/playlist/edit-section-playlist-appearance.php:97
-#: includes/admin-new/partials/edit/playlist/edit-section-playlist-audio.php:31
-#: includes/admin-new/partials/edit/playlist/edit-section-playlist-items.php:95
-#: includes/admin-new/partials/edit/playlist/edit-section-playlist-layout.php:60
-msgid "PRO"
 msgstr ""
 
 #: includes/admin-new/partials/edit/common/edit-layout-grid.php:117
@@ -835,7 +1013,11 @@ msgstr ""
 msgid "Loading preview…"
 msgstr ""
 
-#: includes/admin-new/partials/edit/common/edit-topbar.php:90
+#: includes/admin-new/partials/edit/common/edit-topbar.php:79
+msgid "Shortcode:"
+msgstr ""
+
+#: includes/admin-new/partials/edit/common/edit-topbar.php:93
 #: includes/class-player-preview.php:173
 msgid "Preview"
 msgstr ""
@@ -847,8 +1029,8 @@ msgstr ""
 
 #: includes/admin-new/partials/edit/player/edit-section-advanced.php:34
 #: includes/class-metaboxes.php:186
-#: includes/elementor/widgets/video-player/trait-content-controls.php:302
-#: includes/libs/lex-settings-new/config/tabs/settings.php:197
+#: includes/elementor/widgets/video-player/trait-content-controls.php:334
+#: includes/libs/lex-settings-new/config/tabs/settings.php:216
 msgid "Initial Volume"
 msgstr ""
 
@@ -858,9 +1040,9 @@ msgstr ""
 
 #: includes/admin-new/partials/edit/player/edit-section-advanced.php:48
 #: includes/class-metaboxes.php:216
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:202
-#: includes/elementor/widgets/video-player/trait-content-controls.php:360
-#: includes/libs/lex-settings-new/config/tabs/settings.php:253
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:206
+#: includes/elementor/widgets/video-player/trait-content-controls.php:392
+#: includes/libs/lex-settings-new/config/tabs/settings.php:272
 msgid "Skip Forward/Back Amount"
 msgstr ""
 
@@ -870,15 +1052,15 @@ msgstr ""
 
 #: includes/admin-new/partials/edit/player/edit-section-advanced.php:64
 #: includes/class-metaboxes.php:207
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:270
-#: includes/elementor/widgets/video-player/trait-content-controls.php:499
-#: includes/libs/lex-settings-new/config/tabs/settings.php:209
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:274
+#: includes/elementor/widgets/video-player/trait-content-controls.php:531
+#: includes/libs/lex-settings-new/config/tabs/settings.php:228
 msgid "Starting Playback Speed"
 msgstr ""
 
 #: includes/admin-new/partials/edit/player/edit-section-advanced.php:76
 #: includes/class-metaboxes.php:228
-#: includes/libs/lex-settings-new/config/tabs/settings.php:238
+#: includes/libs/lex-settings-new/config/tabs/settings.php:257
 msgid "Time Display Format"
 msgstr ""
 
@@ -888,112 +1070,169 @@ msgid "Seek Tooltips"
 msgstr ""
 
 #: includes/admin-new/partials/edit/player/edit-section-advanced.php:103
-#: includes/class-metaboxes.php:351
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:290
-#: includes/elementor/widgets/video-player/trait-content-controls.php:546
-#: includes/libs/lex-settings-new/config/tabs/settings.php:163
+#: includes/class-metaboxes.php:375
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:294
+#: includes/elementor/widgets/video-player/trait-content-controls.php:578
+#: includes/libs/lex-settings-new/config/tabs/settings.php:182
 msgid "HTML5 Media Preload"
 msgstr ""
 
-#: includes/admin-new/partials/edit/player/edit-section-behavior.php:19
+#: includes/admin-new/partials/edit/player/edit-section-behavior.php:32
 #: includes/class-metaboxes.php:153
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:134
-#: includes/elementor/widgets/video-player/trait-content-controls.php:252
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:138
+#: includes/elementor/widgets/video-player/trait-content-controls.php:284
 #: includes/libs/lex-settings-new/config/tabs/settings.php:94
 msgid "Autoplay"
 msgstr ""
 
-#: includes/admin-new/partials/edit/player/edit-section-behavior.php:30
+#: includes/admin-new/partials/edit/player/edit-section-behavior.php:43
 #: includes/class-metaboxes.php:164
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:151
-#: includes/elementor/widgets/video-player/trait-content-controls.php:269
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:155
+#: includes/elementor/widgets/video-player/trait-content-controls.php:301
 #: includes/libs/lex-settings-new/config/tabs/settings.php:104
 msgid "Start Muted"
 msgstr ""
 
-#: includes/admin-new/partials/edit/player/edit-section-behavior.php:41
+#: includes/admin-new/partials/edit/player/edit-section-behavior.php:54
 #: includes/class-metaboxes.php:175
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:168
-#: includes/elementor/widgets/video-player/trait-content-controls.php:286
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:172
+#: includes/elementor/widgets/video-player/trait-content-controls.php:318
 #: includes/libs/lex-settings-new/config/tabs/settings.php:122
 msgid "Loop Playback"
 msgstr ""
 
-#: includes/admin-new/partials/edit/player/edit-section-behavior.php:52
-msgid "Click Video to Play/Pause (Video)"
+#: includes/admin-new/partials/edit/player/edit-section-behavior.php:65
+#: includes/class-metaboxes.php:280
+#: includes/elementor/widgets/video-player/trait-content-controls.php:358
+#: includes/libs/lex-settings-new/config/tabs/settings.php:336
+msgid "Click Video to Play/Pause"
 msgstr ""
 
-#: includes/admin-new/partials/edit/player/edit-section-behavior.php:63
+#: includes/admin-new/partials/edit/player/edit-section-behavior.php:76
 #: includes/class-metaboxes.php:319
-#: includes/elementor/widgets/video-player/trait-content-controls.php:394
-#: includes/libs/lex-settings-new/config/tabs/settings.php:345
+#: includes/elementor/widgets/video-player/trait-content-controls.php:426
+#: includes/libs/lex-settings-new/config/tabs/settings.php:364
 msgid "Reset to Start When Finished"
 msgstr ""
 
-#: includes/admin-new/partials/edit/player/edit-section-behavior.php:74
-msgid "Allow Fullscreen (Video)"
+#: includes/admin-new/partials/edit/player/edit-section-behavior.php:87
+#: includes/class-metaboxes.php:292
+#: includes/libs/lex-settings-new/config/tabs/settings.php:344
+msgid "Allow Fullscreen"
 msgstr ""
 
-#: includes/admin-new/partials/edit/player/edit-section-behavior.php:85
-#: includes/class-metaboxes.php:340
-#: includes/elementor/widgets/video-player/trait-content-controls.php:446
+#: includes/admin-new/partials/edit/player/edit-section-behavior.php:98
+#: includes/class-metaboxes.php:364
+#: includes/elementor/widgets/video-player/trait-content-controls.php:478
 #: includes/libs/lex-settings-new/config/tabs/settings.php:138
 msgid "Control Button Tooltips"
 msgstr ""
 
-#: includes/admin-new/partials/edit/player/edit-section-behavior.php:97
-msgid "Auto-Hide Controls (Video)"
+#: includes/admin-new/partials/edit/player/edit-section-behavior.php:110
+#: includes/class-metaboxes.php:306
+#: includes/libs/lex-settings-new/config/tabs/settings.php:354
+msgid "Auto-Hide Controls"
 msgstr ""
 
-#: includes/admin-new/partials/edit/player/edit-section-general.php:30
+#: includes/admin-new/partials/edit/player/edit-section-general.php:41
 msgid "Poster/Thumbnail"
 msgstr ""
 
-#: includes/admin-new/partials/edit/player/edit-section-general.php:42
+#: includes/admin-new/partials/edit/player/edit-section-general.php:53
 #: includes/class-metaboxes.php:254
 msgid "Select Image"
 msgstr ""
 
-#: includes/admin-new/partials/edit/player/edit-section-general.php:65
+#: includes/admin-new/partials/edit/player/edit-section-general.php:76
+#: includes/admin-new/partials/edit/player/edit-section-source.php:85
 #: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:219
-#: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:178
+#: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:221
 msgid "Change"
 msgstr ""
 
-#: includes/admin-new/partials/edit/player/edit-section-general.php:68
+#: includes/admin-new/partials/edit/player/edit-section-general.php:79
 #: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:139
 #: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:222
-#: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:109
-#: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:181
+#: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:152
+#: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:224
 #: includes/class-metaboxes.php:108
 #: includes/class-metaboxes.php:138
 #: includes/class-metaboxes.php:255
 msgid "Remove"
 msgstr ""
 
-#: includes/admin-new/partials/edit/player/edit-section-general.php:79
+#: includes/admin-new/partials/edit/player/edit-section-general.php:90
 msgid "Track Title (Audio)"
 msgstr ""
 
-#: includes/admin-new/partials/edit/player/edit-section-general.php:85
+#: includes/admin-new/partials/edit/player/edit-section-general.php:96
 #: includes/class-metaboxes.php:264
 msgid "Defaults to the post title"
 msgstr ""
 
-#: includes/admin-new/partials/edit/player/edit-section-general.php:94
+#: includes/admin-new/partials/edit/player/edit-section-general.php:103
 msgid "Aspect Ratio (Video)"
 msgstr ""
 
-#: includes/admin-new/partials/edit/player/edit-section-general.php:100
-msgid "Empty = Automatic (16:9, 4:3, 1:1, 9:16)"
+#: includes/admin-new/partials/edit/player/edit-section-general.php:116
+msgid "Max Height"
+msgstr ""
+
+#: includes/admin-new/partials/edit/player/edit-section-general.php:125
+msgid "Controls the video's height on screen. The width resizes itself to match. Accepts values like 70vh or 500px."
+msgstr ""
+
+#: includes/admin-new/partials/edit/player/edit-section-general.php:132
+#: includes/admin-new/partials/edit/playlist/edit-section-playlist-layout.php:94
+#: includes/class-metaboxes.php:349
+msgid "Max Width"
+msgstr ""
+
+#: includes/admin-new/partials/edit/player/edit-section-general.php:136
+#: includes/class-metaboxes.php:351
+msgid "e.g. 300px or 60%"
+msgstr ""
+
+#: includes/admin-new/partials/edit/player/edit-section-general.php:141
+msgid "How wide the player may get. It still shrinks on smaller screens. Leave empty to fill the space it sits in."
+msgstr ""
+
+#: includes/admin-new/partials/edit/player/edit-section-general.php:150
+#: includes/admin-new/partials/edit/player/edit-section-general.php:157
+#: includes/class-metaboxes.php:356
+msgid "Alignment"
 msgstr ""
 
 #: includes/admin-new/partials/edit/player/edit-section-layout-branding.php:31
-#: includes/class-metaboxes.php:365
+#: includes/class-metaboxes.php:389
 #: includes/elementor/widgets/audio-player/trait-style-controls.php:18
 #: includes/elementor/widgets/video-player/trait-style-controls.php:19
 #: includes/libs/lex-settings-new/config/tabs/settings.php:43
 msgid "Player Accent Color"
+msgstr ""
+
+#: includes/admin-new/partials/edit/player/edit-section-source.php:57
+msgid "Vimeo URL"
+msgstr ""
+
+#: includes/admin-new/partials/edit/player/edit-section-source.php:60
+msgid "Video URL (CDN)"
+msgstr ""
+
+#: includes/admin-new/partials/edit/player/edit-section-source.php:63
+msgid "YouTube URL"
+msgstr ""
+
+#: includes/admin-new/partials/edit/player/edit-section-source.php:74
+msgid "Uploaded Audio"
+msgstr ""
+
+#: includes/admin-new/partials/edit/player/edit-section-source.php:74
+msgid "Uploaded Video"
+msgstr ""
+
+#: includes/admin-new/partials/edit/player/edit-section-source.php:82
+msgid "No file selected"
 msgstr ""
 
 #: includes/admin-new/partials/edit/player/edit-section-timestamp.php:25
@@ -1004,12 +1243,12 @@ msgstr ""
 msgid "Add media from different sources"
 msgstr ""
 
-#: includes/admin-new/partials/edit/player/edit-source-picker.php:52
+#: includes/admin-new/partials/edit/player/edit-source-picker.php:66
 #: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:121
 msgid "OR"
 msgstr ""
 
-#: includes/admin-new/partials/edit/player/edit-source-picker.php:73
+#: includes/admin-new/partials/edit/player/edit-source-picker.php:100
 msgid "Add Media"
 msgstr ""
 
@@ -1059,7 +1298,7 @@ msgid "Bulk Add"
 msgstr ""
 
 #: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:103
-#: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:119
+#: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:162
 msgid "Paste a link"
 msgstr ""
 
@@ -1090,95 +1329,110 @@ msgid "Additional Data"
 msgstr ""
 
 #: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:166
-#: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:129
+#: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:172
 msgid "Title"
 msgstr ""
 
 #: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:176
-#: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:140
+#: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:183
 #: includes/functions-player.php:79
+#: includes/libs/lex-settings-new/config/tabs/settings.php:448
 msgid "Duration"
 msgstr ""
 
 #: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:179
-#: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:143
+#: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:186
 msgid "e.g. 3:45"
 msgstr ""
 
 #: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:185
-#: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:149
+#: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:192
 msgid "Meta Text"
 msgstr ""
 
 #: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:188
-#: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:152
+#: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:195
 msgid "e.g. Episode 12"
 msgstr ""
 
 #: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:195
-#: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:161
+#: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:204
 #: includes/class-metaboxes.php:252
 msgid "Custom Thumbnail"
 msgstr ""
 
 #: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:207
-#: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:166
+#: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:209
 msgid "No image selected"
 msgstr ""
 
-#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:234
+#. translators: %s: media service name, e.g. Bunny Stream
+#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:257
+msgid "Add from %s"
+msgstr ""
+
+#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:265
 msgid "Paste Media URLs"
 msgstr ""
 
-#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:240
-#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:241
+#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:271
+#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:272
+msgid "(Bunny Storage)"
+msgstr ""
+
+#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:271
+#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:272
 msgid "Paste one URL per line"
 msgstr ""
 
-#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:251
+#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:272
+msgid "(Bunny Stream, Pro)"
+msgstr ""
+
+#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:282
 msgid "Search your media library..."
 msgstr ""
 
-#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:262
-#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:267
+#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:293
+#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:298
 #: includes/admin-new/partials/list/list-toolbar.php:68
 msgid "All"
 msgstr ""
 
-#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:263
-#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:270
 #: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:294
+#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:301
+#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:325
 #: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:47
 msgid "External"
 msgstr ""
 
-#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:264
-#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:271
 #: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:295
+#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:302
+#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:326
 #: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:48
 msgid "Uploaded"
 msgstr ""
 
-#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:360
+#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:391
 msgid "No media found."
 msgstr ""
 
-#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:382
-#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:403
+#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:413
+#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:434
 msgid "Add another after saving"
 msgstr ""
 
-#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:387
-#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:408
-#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:419
+#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:418
+#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:439
+#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:450
 msgid "Cancel"
 msgstr ""
 
-#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:412
+#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:443
 msgid "Bulk Add Tracks"
 msgstr ""
 
-#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:422
+#: includes/admin-new/partials/edit/playlist/edit-playlist-track-drawer.php:453
 #: includes/admin-new/partials/list/list-toolbar.php:168
 msgid "Done"
 msgstr ""
@@ -1209,6 +1463,15 @@ msgstr ""
 
 #: includes/admin-new/partials/edit/playlist/edit-section-playlist-behavior.php:26
 msgid "Start On Item"
+msgstr ""
+
+#: includes/admin-new/partials/edit/playlist/edit-section-playlist-behavior.php:50
+#: includes/admin-new/partials/edit/playlist/edit-section-playlist-behavior.php:61
+msgid "Listen In Order"
+msgstr ""
+
+#: includes/admin-new/partials/edit/playlist/edit-section-playlist-behavior.php:70
+msgid "Visitors can't pick a track from the list. Plays every track from the first one, so Autoplay Next Item and Start On Item are skipped while this is on."
 msgstr ""
 
 #: includes/admin-new/partials/edit/playlist/edit-section-playlist-header.php:27
@@ -1260,7 +1523,7 @@ msgid "Show Meta Text"
 msgstr ""
 
 #: includes/admin-new/partials/edit/playlist/edit-section-playlist-items.php:89
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:314
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:359
 msgid "Play Icon"
 msgstr ""
 
@@ -1280,10 +1543,6 @@ msgstr ""
 msgid "Panel Width"
 msgstr ""
 
-#: includes/admin-new/partials/edit/playlist/edit-section-playlist-layout.php:94
-msgid "Max Width"
-msgstr ""
-
 #: includes/admin-new/partials/edit/playlist/edit-section-playlist-layout.php:105
 msgid "Panel Height Mode"
 msgstr ""
@@ -1292,16 +1551,28 @@ msgstr ""
 msgid "Panel Max Height"
 msgstr ""
 
-#: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:106
+#: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:78
+msgid "Fill missing durations"
+msgstr ""
+
+#: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:141
+msgid "Edit full details (opens in a new tab)"
+msgstr ""
+
+#: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:146
+msgid "Edit full details"
+msgstr ""
+
+#: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:149
 msgid "Duplicate"
 msgstr ""
 
-#: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:196
+#: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:239
 msgid "more"
 msgstr ""
 
-#: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:206
-msgid "No tracks yet. Use Add Track below the preview to get started."
+#: includes/admin-new/partials/edit/playlist/edit-section-playlist-track-list.php:256
+msgid "No tracks yet."
 msgstr ""
 
 #: includes/admin-new/partials/list/list-bulk-bar.php:20
@@ -1399,6 +1670,7 @@ msgstr ""
 #: includes/admin/class-menu.php:608
 #: includes/admin/class-menu.php:670
 #: includes/functions-player.php:103
+#: includes/libs/lex-settings-new/config/tabs/settings.php:449
 msgid "Settings"
 msgstr ""
 
@@ -1532,7 +1804,7 @@ msgstr ""
 #: includes/admin/class-settings-page.php:65
 #: includes/admin/class-settings-page.php:82
 #: includes/admin/class-settings-page.php:102
-#: includes/admin/class-settings-page.php:197
+#: includes/admin/class-settings-page.php:201
 msgid "You do not have sufficient permissions to access this page."
 msgstr ""
 
@@ -1824,19 +2096,11 @@ msgstr ""
 msgid "Demo: HTML5 Video Player"
 msgstr ""
 
-#: includes/class-demo-players.php:66
-msgid "Demo: YouTube Video Player - Auto Play (Muted)"
-msgstr ""
-
-#: includes/class-demo-players.php:76
-msgid "Demo: Audio / Podcast Player - Speed 1.25"
-msgstr ""
-
-#: includes/class-demo-players.php:113
+#: includes/class-demo-players.php:93
 msgid "Demo - Video Playlist"
 msgstr ""
 
-#: includes/class-demo-players.php:114
+#: includes/class-demo-players.php:94
 msgid "Demo - Audio Playlist"
 msgstr ""
 
@@ -1869,7 +2133,7 @@ msgid "Dont select any if you want to use the global Layout"
 msgstr ""
 
 #: includes/class-metaboxes.php:66
-#: includes/elementor/widgets/video-player/trait-content-controls.php:50
+#: includes/elementor/widgets/video-player/trait-content-controls.php:54
 msgid "Video Type"
 msgstr ""
 
@@ -1907,8 +2171,8 @@ msgid "Choose how to provide the video"
 msgstr ""
 
 #: includes/class-metaboxes.php:97
-#: includes/elementor/widgets/video-player/trait-content-controls.php:152
-#: includes/elementor/widgets/video-player/trait-content-controls.php:160
+#: includes/elementor/widgets/video-player/trait-content-controls.php:184
+#: includes/elementor/widgets/video-player/trait-content-controls.php:192
 msgid "Upload Video"
 msgstr ""
 
@@ -1941,7 +2205,7 @@ msgid "https://cdn.plyr.io/static/demo/View_From_A_Blue_Moon_Trailer-576p.mp4"
 msgstr ""
 
 #: includes/class-metaboxes.php:123
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:50
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:54
 msgid "Audio Upload or URL"
 msgstr ""
 
@@ -1950,8 +2214,8 @@ msgid "Choose how to provide the audio"
 msgstr ""
 
 #: includes/class-metaboxes.php:127
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:54
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:66
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:58
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:70
 msgid "Upload Audio"
 msgstr ""
 
@@ -1997,7 +2261,7 @@ msgstr ""
 #: includes/class-metaboxes.php:297
 #: includes/class-metaboxes.php:309
 #: includes/class-metaboxes.php:322
-#: includes/class-metaboxes.php:343
+#: includes/class-metaboxes.php:367
 msgid "Use Global Option"
 msgstr ""
 
@@ -2034,12 +2298,12 @@ msgid "Choose what the time display shows:<br>• <strong>Remaining Time (Countd
 msgstr ""
 
 #: includes/class-metaboxes.php:232
-#: includes/libs/lex-settings-new/config/tabs/settings.php:243
+#: includes/libs/lex-settings-new/config/tabs/settings.php:262
 msgid "Remaining Time (Countdown)"
 msgstr ""
 
 #: includes/class-metaboxes.php:233
-#: includes/libs/lex-settings-new/config/tabs/settings.php:244
+#: includes/libs/lex-settings-new/config/tabs/settings.php:263
 msgid "Elapsed Time (Incremental)"
 msgstr ""
 
@@ -2056,7 +2320,7 @@ msgid "No poster image selected"
 msgstr ""
 
 #: includes/class-metaboxes.php:262
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:120
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:124
 msgid "Track Title"
 msgstr ""
 
@@ -2072,44 +2336,28 @@ msgstr ""
 msgid "Hide the title text next to the poster image, even when one is set (via the field above or the post title)."
 msgstr ""
 
-#: includes/class-metaboxes.php:280
-#: includes/elementor/widgets/video-player/trait-content-controls.php:326
-#: includes/libs/lex-settings-new/config/tabs/settings.php:317
-msgid "Click Video to Play/Pause"
-msgstr ""
-
 #: includes/class-metaboxes.php:281
-#: includes/libs/lex-settings-new/config/tabs/settings.php:319
+#: includes/libs/lex-settings-new/config/tabs/settings.php:338
 msgid "Allow clicking on the video to play or pause"
 msgstr ""
 
-#: includes/class-metaboxes.php:292
-#: includes/libs/lex-settings-new/config/tabs/settings.php:325
-msgid "Allow Fullscreen"
-msgstr ""
-
 #: includes/class-metaboxes.php:293
-#: includes/libs/lex-settings-new/config/tabs/settings.php:327
+#: includes/libs/lex-settings-new/config/tabs/settings.php:346
 msgid "Let viewers expand the video to fullscreen."
 msgstr ""
 
 #: includes/class-metaboxes.php:294
-#: includes/libs/lex-settings-new/config/tabs/settings.php:328
+#: includes/libs/lex-settings-new/config/tabs/settings.php:347
 msgid "<strong>What it does</strong><br>Lets viewers open the video in fullscreen.<br><br><strong>On:</strong> the fullscreen button, double-click on the video, and the F key all work.<br><strong>Off:</strong> all three are disabled, fullscreen is fully turned off.<br><br><strong>Note:</strong> the Player Controls list only sets whether the button shows in the bar. To fully disable fullscreen, turn this off."
 msgstr ""
 
-#: includes/class-metaboxes.php:306
-#: includes/libs/lex-settings-new/config/tabs/settings.php:335
-msgid "Auto-Hide Controls"
-msgstr ""
-
 #: includes/class-metaboxes.php:307
-#: includes/libs/lex-settings-new/config/tabs/settings.php:337
+#: includes/libs/lex-settings-new/config/tabs/settings.php:356
 msgid "Hide controls while playing, show on hover or tap"
 msgstr ""
 
 #: includes/class-metaboxes.php:320
-#: includes/libs/lex-settings-new/config/tabs/settings.php:347
+#: includes/libs/lex-settings-new/config/tabs/settings.php:366
 msgid "Video-only. Reset to the beginning after playback ends. Has no effect on audio players."
 msgstr ""
 
@@ -2122,29 +2370,44 @@ msgid "Sets the player shape so the page does not jump while the video loads."
 msgstr ""
 
 #: includes/class-metaboxes.php:333
-msgid "<strong>What it does</strong><br>Reserves the player shape up front so the page does not jump while the video loads.<br><br><strong>Leave empty</strong> for automatic (most widescreen videos are 16:9).<br><br><strong>Enter <code>width:height</code></strong> to force a shape, for example <code>16:9</code> (widescreen), <code>4:3</code> (older TV), <code>1:1</code> (square), or <code>9:16</code> (vertical / phone)."
+msgid "<strong>What it does</strong><br>Reserves the player shape up front so the page does not jump while the video loads.<br><br><strong>Automatic</strong> defaults to 16:9 (most widescreen videos).<br><br><strong>Pick a shape</strong> to force it, for example <code>9:16</code> for vertical / reel-style video."
 msgstr ""
 
-#: includes/class-metaboxes.php:335
-#: includes/elementor/widgets/video-player/trait-content-controls.php:585
-msgid "16:9"
+#: includes/class-metaboxes.php:340
+msgid "Vertical Video Max Height"
 msgstr ""
 
 #: includes/class-metaboxes.php:341
+msgid "Caps how tall a 9:16 (Vertical / Reel) video is allowed to grow. Leave empty for the default (70vh)."
+msgstr ""
+
+#: includes/class-metaboxes.php:342
+msgid "<strong>What it does</strong><br>Stops a vertical video from filling the whole page height by capping its size.<br><br>Accepts <code>px</code>, <code>%</code>, <code>vh</code>, <code>vw</code>, <code>em</code>, or <code>rem</code>, e.g. <code>70vh</code> or <code>600px</code>. Only affects players explicitly set to a vertical shape above."
+msgstr ""
+
+#: includes/class-metaboxes.php:350
+msgid "How wide this player may get. Leave empty to fill the space it sits in."
+msgstr ""
+
+#: includes/class-metaboxes.php:357
+msgid "Where the player sits when it is narrower than its space. Only used when Max Width is set."
+msgstr ""
+
+#: includes/class-metaboxes.php:365
 msgid "Hover over a button (play, mute, fullscreen) → shows its name as a little bubble (\"Play\", \"Mute\")."
 msgstr ""
 
-#: includes/class-metaboxes.php:352
+#: includes/class-metaboxes.php:376
 msgid "Choose how much HTML5 media loads before the visitor presses play."
 msgstr ""
 
-#: includes/class-metaboxes.php:353
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:291
-#: includes/elementor/widgets/video-player/trait-content-controls.php:547
+#: includes/class-metaboxes.php:377
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:295
+#: includes/elementor/widgets/video-player/trait-content-controls.php:579
 msgid "<strong>Metadata</strong><br>Loads only basic media details when the page opens, such as duration. The actual audio/video starts loading when the visitor presses play. Recommended for most sites.<br><br><strong>None</strong><br>Does not load the media until the visitor presses play. Best when a page has many players or you want to save bandwidth.<br><br><strong>Auto</strong><br>Tells the browser to start loading the media early, before the visitor presses play. Use only when this media is important and most visitors are likely to play it."
 msgstr ""
 
-#: includes/class-metaboxes.php:366
+#: includes/class-metaboxes.php:390
 msgid "Overrides the global accent color for this player. Leave empty to inherit."
 msgstr ""
 
@@ -2166,40 +2429,65 @@ msgstr ""
 msgid "Preview Player: %s"
 msgstr ""
 
-#: includes/class-player-renderer.php:439
+#: includes/class-player-renderer.php:411
+msgid "This video isn't available."
+msgstr ""
+
+#: includes/class-player-renderer.php:412
+msgid "Bunny Stream videos play with Lean Player Pro."
+msgstr ""
+
+#: includes/class-player-renderer.php:417
+msgid "This player's source type isn't recognised. Open the player and choose its source again."
+msgstr ""
+
+#: includes/class-player-renderer.php:515
+msgid "Add an audio link to show this player."
+msgstr ""
+
+#: includes/class-player-renderer.php:650
 msgid "Your browser does not support the audio element."
 msgstr ""
 
-#: includes/class-player-renderer.php:499
+#: includes/class-player-renderer.php:666
+msgid "Add a video file link to show this player."
+msgstr ""
+
+#: includes/class-player-renderer.php:722
 #: includes/functions-player.php:121
+#: includes/libs/lex-settings-new/config/tabs/settings.php:460
 msgid "Download"
 msgstr ""
 
-#: includes/elementor/widgets/audio-player.php:19
+#: includes/class-player-renderer.php:738
+msgid "Add a YouTube link to show this player."
+msgstr ""
+
+#: includes/class-player-renderer.php:768
+msgid "Add a Vimeo link to show this player."
+msgstr ""
+
+#: includes/class-player-renderer.php:942
+msgid "This video isn't available yet."
+msgstr ""
+
+#: includes/class-player-renderer.php:977
+msgid "Only people who can edit this site see this message."
+msgstr ""
+
+#: includes/elementor/widgets/audio-player.php:20
 #: includes/libs/lex-settings-new/config/tabs/audio-player.php:7
 msgid "Audio Player"
 msgstr ""
 
-#: includes/elementor/widgets/audio-player.php:65
-#: includes/elementor/widgets/video-player.php:62
-msgid "Select a saved player."
-msgstr ""
-
-#: includes/elementor/widgets/audio-player.php:74
-#: includes/elementor/widgets/video-player.php:71
-#: includes/shortcodes/class-player-shortcode.php:91
-#: includes/shortcodes/class-player-shortcode.php:95
-msgid "Player not found."
-msgstr ""
-
-#: includes/elementor/widgets/audio-player.php:94
-#: includes/elementor/widgets/video-player.php:87
+#: includes/elementor/widgets/audio-player.php:76
+#: includes/elementor/widgets/video-player.php:69
 msgid "— Select a player —"
 msgstr ""
 
 #. translators: %d: Player post ID, shown when the player has no title
-#: includes/elementor/widgets/audio-player.php:114
-#: includes/elementor/widgets/video-player.php:107
+#: includes/elementor/widgets/audio-player.php:96
+#: includes/elementor/widgets/video-player.php:89
 msgid "Player #%d"
 msgstr ""
 
@@ -2213,184 +2501,219 @@ msgstr ""
 msgid "Player Source"
 msgstr ""
 
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:25
-#: includes/elementor/widgets/video-player/trait-content-controls.php:25
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:26
+#: includes/elementor/widgets/video-player/trait-content-controls.php:26
+msgid "Saved Player (Recommended)"
+msgstr ""
+
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:27
+#: includes/elementor/widgets/video-player/trait-content-controls.php:27
 msgid "Manual (set source here)"
 msgstr ""
 
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:26
-#: includes/elementor/widgets/video-player/trait-content-controls.php:26
-msgid "Saved Player"
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:29
+#: includes/elementor/widgets/video-player/trait-content-controls.php:29
+msgid "We recommend picking a Saved Player from the Player Manager: it can be reused across widgets and pages, and updated in one place. Manual sets the source directly on this widget instead."
 msgstr ""
 
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:28
-#: includes/elementor/widgets/video-player/trait-content-controls.php:28
-msgid "Pick a saved player from the Player Manager, or set the source manually below."
-msgstr ""
-
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:36
-#: includes/elementor/widgets/video-player/trait-content-controls.php:36
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:37
+#: includes/elementor/widgets/video-player/trait-content-controls.php:37
 msgid "Select Player"
 msgstr ""
 
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:40
-#: includes/elementor/widgets/video-player/trait-content-controls.php:40
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:41
+#: includes/elementor/widgets/video-player/trait-content-controls.php:41
 msgid "The saved player's own settings apply. Styling below still works."
 msgstr ""
 
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:55
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:79
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:59
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:83
 msgid "Audio Link"
 msgstr ""
 
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:81
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:85
 msgid "https://example.com/music-name.mp3"
 msgstr ""
 
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:104
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:108
 msgid "Poster Image"
 msgstr ""
 
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:122
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:126
 msgid "Shown alongside the poster image."
 msgstr ""
 
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:136
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:140
 msgid "Note: Mobile browsers don't allow autoplay for Audio. Some desktop or laptop browsers also automatically block videos from automatically playing or may automatically mute the audio."
 msgstr ""
 
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:153
-#: includes/elementor/widgets/video-player/trait-content-controls.php:271
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:157
+#: includes/elementor/widgets/video-player/trait-content-controls.php:303
 msgid "Enable this to start playback muted. This is also usefull if you experience autoplay is not working from your browser."
 msgstr ""
 
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:170
-#: includes/elementor/widgets/video-player/trait-content-controls.php:288
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:174
+#: includes/elementor/widgets/video-player/trait-content-controls.php:320
 msgid "Loop the current media. "
 msgstr ""
 
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:185
-#: includes/elementor/widgets/video-player/trait-content-controls.php:343
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:189
+#: includes/elementor/widgets/video-player/trait-content-controls.php:375
 msgid "Display Time As Countdown"
 msgstr ""
 
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:187
-#: includes/elementor/widgets/video-player/trait-content-controls.php:345
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:191
+#: includes/elementor/widgets/video-player/trait-content-controls.php:377
 msgid "Display the current time as a countdown rather than an incremental counter."
 msgstr ""
 
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:204
-#: includes/elementor/widgets/video-player/trait-content-controls.php:362
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:208
+#: includes/elementor/widgets/video-player/trait-content-controls.php:394
 msgid "The time, in seconds, to seek when a user hits fast forward or rewind."
 msgstr ""
 
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:219
-#: includes/elementor/widgets/video-player/trait-content-controls.php:463
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:223
+#: includes/elementor/widgets/video-player/trait-content-controls.php:495
 msgid "Display Seek Tooltip"
 msgstr ""
 
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:221
-#: includes/elementor/widgets/video-player/trait-content-controls.php:465
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:225
+#: includes/elementor/widgets/video-player/trait-content-controls.php:497
 msgid "Display a seek tooltip to indicate on click where the media would seek to."
 msgstr ""
 
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:236
-#: includes/elementor/widgets/video-player/trait-content-controls.php:412
-#: includes/libs/lex-settings-new/config/tabs/settings.php:276
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:240
+#: includes/elementor/widgets/video-player/trait-content-controls.php:444
+#: includes/libs/lex-settings-new/config/tabs/settings.php:295
 msgid "Keyboard Shortcuts"
 msgstr ""
 
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:238
-#: includes/elementor/widgets/video-player/trait-content-controls.php:414
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:242
+#: includes/elementor/widgets/video-player/trait-content-controls.php:446
 msgid "Allow viewers to control playback with keyboard keys (Space, arrow keys, M, F). Works when the player is focused."
 msgstr ""
 
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:253
-#: includes/elementor/widgets/video-player/trait-content-controls.php:429
-#: includes/libs/lex-settings-new/config/tabs/settings.php:287
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:257
+#: includes/elementor/widgets/video-player/trait-content-controls.php:461
+#: includes/libs/lex-settings-new/config/tabs/settings.php:306
 msgid "Global Keyboard Shortcuts"
 msgstr ""
 
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:255
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:259
 msgid "Works from anywhere on the page - only use with one player per page."
 msgstr ""
 
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:274
-#: includes/elementor/widgets/video-player/trait-content-controls.php:503
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:278
+#: includes/elementor/widgets/video-player/trait-content-controls.php:535
 msgid "0.5"
 msgstr ""
 
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:275
-#: includes/elementor/widgets/video-player/trait-content-controls.php:504
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:279
+#: includes/elementor/widgets/video-player/trait-content-controls.php:536
 msgid "0.75"
 msgstr ""
 
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:276
-#: includes/elementor/widgets/video-player/trait-content-controls.php:505
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:280
+#: includes/elementor/widgets/video-player/trait-content-controls.php:537
 msgid "1"
 msgstr ""
 
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:277
-#: includes/elementor/widgets/video-player/trait-content-controls.php:506
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:281
+#: includes/elementor/widgets/video-player/trait-content-controls.php:538
 msgid "1.25"
 msgstr ""
 
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:278
-#: includes/elementor/widgets/video-player/trait-content-controls.php:507
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:282
+#: includes/elementor/widgets/video-player/trait-content-controls.php:539
 msgid "1.5"
 msgstr ""
 
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:309
-#: includes/elementor/widgets/video-player/trait-content-controls.php:597
-msgid "Control Options"
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:313
+#: includes/elementor/widgets/video-player/trait-content-controls.php:629
+msgid "Player Layout (Recommended)"
 msgstr ""
 
 #: includes/elementor/widgets/audio-player/trait-content-controls.php:315
+#: includes/elementor/widgets/video-player/trait-content-controls.php:632
+msgid "Per-widget layout override. Inherit follows the site default (Settings → Layout & Branding)."
+msgstr ""
+
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:318
+#: includes/elementor/widgets/video-player/trait-content-controls.php:635
+msgid "Inherit (site-wide default)"
+msgstr ""
+
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:339
+#: includes/elementor/widgets/video-player/trait-content-controls.php:656
+msgid "Need a fully custom bar? Build a Custom Preset"
+msgstr ""
+
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:343
+#: includes/elementor/widgets/video-player/trait-content-controls.php:660
+msgid "here"
+msgstr ""
+
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:344
+#: includes/elementor/widgets/video-player/trait-content-controls.php:661
+msgid "Pro to apply"
+msgstr ""
+
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:354
+#: includes/elementor/widgets/video-player/trait-content-controls.php:671
+msgid "Control Options (Legacy)"
+msgstr ""
+
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:356
+#: includes/elementor/widgets/video-player/trait-content-controls.php:674
+msgid "Legacy control picker; only applies while Layout is Inherit."
+msgstr ""
+
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:360
 #: includes/elementor/widgets/audio-player/trait-style-controls.php:133
 #: includes/elementor/widgets/audio-player/trait-style-controls.php:248
-#: includes/elementor/widgets/video-player/trait-content-controls.php:604
+#: includes/elementor/widgets/video-player/trait-content-controls.php:679
 #: includes/elementor/widgets/video-player/trait-style-controls.php:64
 #: includes/elementor/widgets/video-player/trait-style-controls.php:166
 #: includes/functions-player.php:67
 msgid "Progress Bar"
 msgstr ""
 
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:316
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:361
 msgid "Mute Icon"
 msgstr ""
 
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:317
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:362
 msgid "Volume Bar"
 msgstr ""
 
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:318
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:363
 #: includes/elementor/widgets/audio-player/trait-style-controls.php:176
-#: includes/elementor/widgets/video-player/trait-content-controls.php:609
+#: includes/elementor/widgets/video-player/trait-content-controls.php:684
 #: includes/elementor/widgets/video-player/trait-style-controls.php:107
 msgid "Settings Icon"
 msgstr ""
 
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:319
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:364
 msgid "Airplay Icon"
 msgstr ""
 
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:320
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:365
 #: includes/elementor/widgets/audio-player/trait-style-controls.php:189
 msgid "Download Button"
 msgstr ""
 
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:335
-#: includes/elementor/widgets/video-player/trait-content-controls.php:628
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:384
+#: includes/elementor/widgets/video-player/trait-content-controls.php:707
 msgid "Debugging"
 msgstr ""
 
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:343
-#: includes/elementor/widgets/video-player/trait-content-controls.php:636
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:392
+#: includes/elementor/widgets/video-player/trait-content-controls.php:715
 msgid "Debug Mode"
 msgstr ""
 
-#: includes/elementor/widgets/audio-player/trait-content-controls.php:345
-#: includes/elementor/widgets/video-player/trait-content-controls.php:638
+#: includes/elementor/widgets/audio-player/trait-content-controls.php:394
+#: includes/elementor/widgets/video-player/trait-content-controls.php:717
 msgid "Enable it when the player does not work properly. When debug is enable, the browser will show the informations about this player in the browser console. This is helpful for developer."
 msgstr ""
 
@@ -2569,9 +2892,10 @@ msgid "Played"
 msgstr ""
 
 #: includes/elementor/widgets/audio-player/trait-style-controls.php:160
-#: includes/elementor/widgets/video-player/trait-content-controls.php:607
+#: includes/elementor/widgets/video-player/trait-content-controls.php:682
 #: includes/elementor/widgets/video-player/trait-style-controls.php:91
 #: includes/functions-player.php:91
+#: includes/libs/lex-settings-new/config/tabs/settings.php:446
 msgid "Volume"
 msgstr ""
 
@@ -2660,7 +2984,8 @@ msgstr ""
 #: includes/elementor/widgets/playlist.php:15
 #: includes/elementor/widgets/playlist/trait-content-controls.php:9
 #: includes/libs/lex-settings-new/config/tabs/playlist-shortcode.php:7
-#: includes/libs/lex-settings-new/config/tabs/settings.php:357
+#: includes/libs/lex-settings-new/config/tabs/settings.php:376
+#: includes/libs/lex-settings-new/config/tabs/settings.php:488
 msgid "Playlist"
 msgstr ""
 
@@ -2690,230 +3015,317 @@ msgstr ""
 msgid "Pick a playlist from the Playlist Manager."
 msgstr ""
 
+#: includes/elementor/widgets/playlist/trait-content-controls.php:31
+#: includes/elementor/widgets/trait-saved-player-extras.php:25
+msgid "Opens in a new tab. Reload this page after saving to see your changes."
+msgstr ""
+
+#: includes/elementor/widgets/trait-saved-player-extras.php:51
+msgid "Source Override"
+msgstr ""
+
+#: includes/elementor/widgets/trait-saved-player-extras.php:64
+msgid "Audio Source Override (optional)"
+msgstr ""
+
+#: includes/elementor/widgets/trait-saved-player-extras.php:65
+msgid "Video Source Override (optional)"
+msgstr ""
+
+#: includes/elementor/widgets/trait-saved-player-extras.php:69
+msgid "e.g. https://example.com/episode.mp3"
+msgstr ""
+
+#: includes/elementor/widgets/trait-saved-player-extras.php:70
+msgid "e.g. https://vimeo.com/22439234"
+msgstr ""
+
+#: includes/elementor/widgets/trait-saved-player-extras.php:72
+msgid "Keeps this player's look and settings but plays this audio file instead. Leave empty to play the saved audio."
+msgstr ""
+
+#: includes/elementor/widgets/trait-saved-player-extras.php:73
+msgid "Keeps this player's look and settings but plays this video instead. YouTube, Vimeo, Bunny or a video file link, or an ID. Leave empty to play the saved video."
+msgstr ""
+
+#: includes/elementor/widgets/trait-saved-player-extras.php:87
+msgid "Poster for the Override"
+msgstr ""
+
+#: includes/elementor/widgets/trait-saved-player-extras.php:90
+msgid "Used only when the box above has a link. Pick Featured Image from the dynamic tags to use each post's image."
+msgstr ""
+
+#: includes/elementor/widgets/trait-saved-player-extras.php:105
+msgid "Track Title for the Override"
+msgstr ""
+
+#: includes/elementor/widgets/trait-saved-player-extras.php:108
+msgid "Shown with the poster. Pick Post Title from the dynamic tags to use each post's title."
+msgstr ""
+
+#: includes/elementor/widgets/trait-saved-player-extras.php:132
+msgid "Select a saved player."
+msgstr ""
+
+#: includes/elementor/widgets/trait-saved-player-extras.php:141
+#: includes/shortcodes/class-player-shortcode.php:114
+#: includes/shortcodes/class-player-shortcode.php:118
+msgid "Player not found."
+msgstr ""
+
+#: includes/elementor/widgets/trait-saved-player-extras.php:154
+msgid "This player is members-only, so its audio source can't be overridden here. Showing its own saved audio."
+msgstr ""
+
+#: includes/elementor/widgets/trait-saved-player-extras.php:155
+msgid "This player is members-only, so its video source can't be overridden here. Showing its own saved video."
+msgstr ""
+
+#. translators: %s: what was typed or pulled into the Audio Source Override box
+#: includes/elementor/widgets/trait-saved-player-extras.php:162
+msgid "Couldn't read \"%s\" as an audio link. Showing the saved player's own audio."
+msgstr ""
+
+#. translators: %s: what was typed or pulled into the Video Source Override box
+#: includes/elementor/widgets/trait-saved-player-extras.php:164
+msgid "Couldn't read \"%s\" as a video link or ID. Showing the saved player's own video."
+msgstr ""
+
 #: includes/elementor/widgets/video-player.php:15
 #: includes/libs/lex-settings-new/config/tabs/video-player.php:7
 msgid "Video Player"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:54
+#: includes/elementor/widgets/video-player/trait-content-controls.php:59
 msgid "Youtube"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:56
+#: includes/elementor/widgets/video-player/trait-content-controls.php:61
 msgid "HTML5"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:67
-msgid "Youtube Video ID"
+#: includes/elementor/widgets/video-player/trait-content-controls.php:73
+msgid "YouTube Video ID or Link"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:69
+#: includes/elementor/widgets/video-player/trait-content-controls.php:76
 msgid "bTqVqk7FSmY"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:70
-#: includes/elementor/widgets/video-player/trait-content-controls.php:92
-msgid "Put your video id here"
+#: includes/elementor/widgets/video-player/trait-content-controls.php:77
+msgid "Video ID or link, e.g. https://youtu.be/bTqVqk7FSmY"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:89
-msgid "Vimeo Video ID"
+#: includes/elementor/widgets/video-player/trait-content-controls.php:97
+msgid "Vimeo Video ID or Link"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:91
+#: includes/elementor/widgets/video-player/trait-content-controls.php:100
 msgid "76979871"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:110
+#: includes/elementor/widgets/video-player/trait-content-controls.php:101
+msgid "Video ID or link, e.g. https://vimeo.com/22439234"
+msgstr ""
+
+#: includes/elementor/widgets/video-player/trait-content-controls.php:124
+msgid "Paste a play, embed or stream link from your Bunny dashboard."
+msgstr ""
+
+#: includes/elementor/widgets/video-player/trait-content-controls.php:142
 msgid "Add Custom Poster"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:126
+#: includes/elementor/widgets/video-player/trait-content-controls.php:158
 msgid "Custom Poster For Video"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:148
+#: includes/elementor/widgets/video-player/trait-content-controls.php:180
 msgid "Video Source"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:153
+#: includes/elementor/widgets/video-player/trait-content-controls.php:185
 msgid "Put Video Link"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:179
+#: includes/elementor/widgets/video-player/trait-content-controls.php:211
 msgid "Video Link"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:181
+#: includes/elementor/widgets/video-player/trait-content-controls.php:213
 msgid "https://your-link.com"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:203
+#: includes/elementor/widgets/video-player/trait-content-controls.php:235
 msgid "Video Size"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:206
+#: includes/elementor/widgets/video-player/trait-content-controls.php:238
 msgid "Select"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:207
-#: includes/elementor/widgets/video-player/trait-content-controls.php:524
+#: includes/elementor/widgets/video-player/trait-content-controls.php:239
+#: includes/elementor/widgets/video-player/trait-content-controls.php:556
 msgid "240"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:208
-#: includes/elementor/widgets/video-player/trait-content-controls.php:525
+#: includes/elementor/widgets/video-player/trait-content-controls.php:240
+#: includes/elementor/widgets/video-player/trait-content-controls.php:557
 msgid "360"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:209
-#: includes/elementor/widgets/video-player/trait-content-controls.php:526
+#: includes/elementor/widgets/video-player/trait-content-controls.php:241
+#: includes/elementor/widgets/video-player/trait-content-controls.php:558
 msgid "480"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:210
-#: includes/elementor/widgets/video-player/trait-content-controls.php:230
-#: includes/elementor/widgets/video-player/trait-content-controls.php:527
+#: includes/elementor/widgets/video-player/trait-content-controls.php:242
+#: includes/elementor/widgets/video-player/trait-content-controls.php:262
+#: includes/elementor/widgets/video-player/trait-content-controls.php:559
 msgid "576"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:211
-#: includes/elementor/widgets/video-player/trait-content-controls.php:234
-#: includes/elementor/widgets/video-player/trait-content-controls.php:528
+#: includes/elementor/widgets/video-player/trait-content-controls.php:243
+#: includes/elementor/widgets/video-player/trait-content-controls.php:266
+#: includes/elementor/widgets/video-player/trait-content-controls.php:560
 msgid "720"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:212
-#: includes/elementor/widgets/video-player/trait-content-controls.php:238
-#: includes/elementor/widgets/video-player/trait-content-controls.php:529
+#: includes/elementor/widgets/video-player/trait-content-controls.php:244
+#: includes/elementor/widgets/video-player/trait-content-controls.php:270
+#: includes/elementor/widgets/video-player/trait-content-controls.php:561
 msgid "1080"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:213
-#: includes/elementor/widgets/video-player/trait-content-controls.php:530
+#: includes/elementor/widgets/video-player/trait-content-controls.php:245
+#: includes/elementor/widgets/video-player/trait-content-controls.php:562
 msgid "1440"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:214
-#: includes/elementor/widgets/video-player/trait-content-controls.php:531
+#: includes/elementor/widgets/video-player/trait-content-controls.php:246
+#: includes/elementor/widgets/video-player/trait-content-controls.php:563
 msgid "2160"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:215
-#: includes/elementor/widgets/video-player/trait-content-controls.php:532
+#: includes/elementor/widgets/video-player/trait-content-controls.php:247
+#: includes/elementor/widgets/video-player/trait-content-controls.php:564
 msgid "2880"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:216
-#: includes/elementor/widgets/video-player/trait-content-controls.php:533
+#: includes/elementor/widgets/video-player/trait-content-controls.php:248
+#: includes/elementor/widgets/video-player/trait-content-controls.php:565
 msgid "4320"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:224
+#: includes/elementor/widgets/video-player/trait-content-controls.php:256
 msgid "Video List"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:254
+#: includes/elementor/widgets/video-player/trait-content-controls.php:286
 msgid "Autoplay varies for each user by an intelligent system of the browsers. If you experience Autoplay does not work from your browser. Enable the \"Start Muted\" option below. <br><br>Muted autoplay is always allowed."
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:328
+#: includes/elementor/widgets/video-player/trait-content-controls.php:360
 msgid "Click (or tap) of the video container will toggle play/pause."
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:329
+#: includes/elementor/widgets/video-player/trait-content-controls.php:361
 msgid "Enable"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:330
+#: includes/elementor/widgets/video-player/trait-content-controls.php:362
 msgid "Disable"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:377
+#: includes/elementor/widgets/video-player/trait-content-controls.php:409
 msgid "Hide Control Icons After 2s"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:379
+#: includes/elementor/widgets/video-player/trait-content-controls.php:411
 msgid "Hide video controls automatically after 2s of no mouse or focus movement,"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:396
+#: includes/elementor/widgets/video-player/trait-content-controls.php:428
 msgid "Back to start after end of playing"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:431
+#: includes/elementor/widgets/video-player/trait-content-controls.php:463
 msgid "Works from anywhere on the page — only use with one player per page."
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:448
+#: includes/elementor/widgets/video-player/trait-content-controls.php:480
 msgid "Display control labels as tooltips on :hover & :focus"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:482
+#: includes/elementor/widgets/video-player/trait-content-controls.php:514
 msgid "Fullscreen Button"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:484
+#: includes/elementor/widgets/video-player/trait-content-controls.php:516
 msgid "Enable fullscreen when double click on the player"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:520
+#: includes/elementor/widgets/video-player/trait-content-controls.php:552
 msgid "Starting Video Quality"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:565
+#: includes/elementor/widgets/video-player/trait-content-controls.php:597
 msgid "Enable Custom Ratio"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:566
+#: includes/elementor/widgets/video-player/trait-content-controls.php:598
 msgid "Force an aspect ratio."
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:582
+#: includes/elementor/widgets/video-player/trait-content-controls.php:614
 msgid "Ratio"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:583
+#: includes/elementor/widgets/video-player/trait-content-controls.php:615
 msgid "The format is 'w:h' - e.g. 16:9 or 4:3 or other"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:599
-msgid "Add/Remove your prefered video control options"
+#: includes/elementor/widgets/video-player/trait-content-controls.php:617
+msgid "16:9"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:602
+#: includes/elementor/widgets/video-player/trait-content-controls.php:677
 msgid "Play Large"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:603
+#: includes/elementor/widgets/video-player/trait-content-controls.php:678
 #: includes/functions-player.php:55
+#: includes/libs/lex-settings-new/config/tabs/settings.php:439
 msgid "Play"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:605
+#: includes/elementor/widgets/video-player/trait-content-controls.php:680
 #: includes/functions-player.php:73
+#: includes/libs/lex-settings-new/config/tabs/settings.php:447
 msgid "Current Time"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:606
+#: includes/elementor/widgets/video-player/trait-content-controls.php:681
 #: includes/functions-player.php:85
+#: includes/libs/lex-settings-new/config/tabs/settings.php:444
 msgid "Mute"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:608
+#: includes/elementor/widgets/video-player/trait-content-controls.php:683
 msgid "Caption"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:610
+#: includes/elementor/widgets/video-player/trait-content-controls.php:685
 msgid "PIP"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:611
+#: includes/elementor/widgets/video-player/trait-content-controls.php:686
 #: includes/functions-player.php:115
 msgid "Airplay"
 msgstr ""
 
-#: includes/elementor/widgets/video-player/trait-content-controls.php:612
+#: includes/elementor/widgets/video-player/trait-content-controls.php:687
 msgid "Fullscreen"
 msgstr ""
 
@@ -2926,10 +3338,12 @@ msgid "Play Large (Video Only)"
 msgstr ""
 
 #: includes/functions-player.php:43
+#: includes/libs/lex-settings-new/config/tabs/settings.php:441
 msgid "Restart"
 msgstr ""
 
 #: includes/functions-player.php:49
+#: includes/libs/lex-settings-new/config/tabs/settings.php:442
 msgid "Rewind"
 msgstr ""
 
@@ -2981,79 +3395,100 @@ msgstr ""
 msgid "4x (Very Fast)"
 msgstr ""
 
+#: includes/functions-player.php:180
+msgid "Automatic (16:9)"
+msgstr ""
+
+#: includes/functions-player.php:182
+msgid "4:3 (Standard)"
+msgstr ""
+
 #: includes/functions-player.php:184
+msgid "9:16 (Vertical / Reel)"
+msgstr ""
+
+#: includes/functions-player.php:199
+msgid "Center"
+msgstr ""
+
+#: includes/functions-player.php:237
 #: includes/libs/lex-settings-new/config/tabs/all-options.php:16
 #: includes/libs/lex-settings-new/config/tabs/all-options.php:120
 #: includes/libs/lex-settings-new/config/tabs/all-options.php:188
 msgid "Default"
 msgstr ""
 
-#: includes/functions-player.php:196
+#: includes/functions-player.php:250
 msgid "Modern"
 msgstr ""
 
-#: includes/functions-player.php:212
+#: includes/functions-player.php:267
 msgid "Simple"
 msgstr ""
 
-#: includes/functions-player.php:220
+#: includes/functions-player.php:275
 msgid "Floating"
 msgstr ""
 
-#: includes/functions-player.php:228
+#: includes/functions-player.php:288
 msgid "Minimal"
 msgstr ""
 
-#: includes/functions-player.php:378
-#: includes/functions-player.php:400
+#: includes/functions-player.php:593
+#: includes/functions-player.php:617
 msgid "Uploaded File"
 msgstr ""
 
-#: includes/functions-player.php:384
+#: includes/functions-player.php:599
 msgid "Audio File"
 msgstr ""
 
-#: includes/functions-player.php:406
+#: includes/functions-player.php:611
+#: includes/functions-player.php:1125
+msgid "Bunny"
+msgstr ""
+
+#: includes/functions-player.php:623
 msgid "HTML5 Video"
 msgstr ""
 
 #. translators: %s: YouTube video ID.
-#: includes/functions-player.php:542
+#: includes/functions-player.php:856
 msgid "YouTube Video (%s)"
 msgstr ""
 
 #. translators: %s: Vimeo video ID.
-#: includes/functions-player.php:544
+#: includes/functions-player.php:858
 msgid "Vimeo Video (%s)"
 msgstr ""
 
-#: includes/functions-player.php:743
-#: includes/functions-player.php:773
+#: includes/functions-player.php:1096
+#: includes/functions-player.php:1133
 msgid "External Link"
 msgstr ""
 
-#: includes/functions-player.php:748
-#: includes/functions-player.php:779
+#: includes/functions-player.php:1101
+#: includes/functions-player.php:1139
 #: includes/libs/lex-settings-new/config/tabs/audio-player.php:35
 #: includes/libs/lex-settings-new/config/tabs/video-player.php:45
 msgid "Self Hosted"
 msgstr ""
 
-#: includes/functions-player.php:799
+#: includes/functions-player.php:1159
 msgid "Paste a direct audio file link (MP3, WAV, M4A…)"
 msgstr ""
 
-#: includes/functions-player.php:800
+#: includes/functions-player.php:1160
 msgid ""
 "e.g. https://example.com/song.mp3, https://example.com/episode.m4a,\n"
 "or any direct .wav file URL."
 msgstr ""
 
-#: includes/functions-player.php:801
+#: includes/functions-player.php:1161
 msgid "Direct audio file URL (MP3, WAV, M4A…)"
 msgstr ""
 
-#: includes/functions-player.php:802
+#: includes/functions-player.php:1162
 msgid ""
 "One URL per line, e.g:\n"
 "https://example.com/song.mp3\n"
@@ -3061,25 +3496,25 @@ msgid ""
 "https://example.com/track.wav"
 msgstr ""
 
-#: includes/functions-player.php:803
+#: includes/functions-player.php:1163
 msgid "Direct audio file links, one per line. Titles are taken from the file name. Up to 50 per batch."
 msgstr ""
 
-#: includes/functions-player.php:808
-msgid "Paste a YouTube, Vimeo, or direct media link…"
+#: includes/functions-player.php:1168
+msgid "Paste a YouTube, Vimeo, Bunny Stream, or direct media link…"
 msgstr ""
 
-#: includes/functions-player.php:809
+#: includes/functions-player.php:1169
 msgid ""
 "e.g. https://www.youtube.com/watch?v=bTqVqk7FSmY, https://vimeo.com/22439234,\n"
 "or any direct .mp4 file URL."
 msgstr ""
 
-#: includes/functions-player.php:810
-msgid "YouTube, Vimeo, or direct media file URL"
+#: includes/functions-player.php:1170
+msgid "YouTube, Vimeo, Bunny Stream, or direct media file URL"
 msgstr ""
 
-#: includes/functions-player.php:811
+#: includes/functions-player.php:1171
 msgid ""
 "One URL per line, e.g:\n"
 "https://www.youtube.com/watch?v=bTqVqk7FSmY\n"
@@ -3087,49 +3522,74 @@ msgid ""
 "https://example.com/video.mp4"
 msgstr ""
 
-#: includes/functions-player.php:812
+#: includes/functions-player.php:1172
 msgid "YouTube, Vimeo, or direct media file links. Titles are fetched automatically. Up to 50 per batch."
 msgstr ""
 
-#: includes/functions-player.php:868
+#: includes/functions-player.php:1333
 msgid "Please enter a media URL or choose an upload."
 msgstr ""
 
-#: includes/functions-player.php:877
+#: includes/functions-player.php:1342
 msgid "That media file could not be found."
 msgstr ""
 
-#: includes/functions-player.php:893
+#: includes/functions-player.php:1358
 msgid "That file is not a video or audio file."
 msgstr ""
 
-#: includes/functions-player.php:897
+#: includes/functions-player.php:1362
 msgid "That does not look like a valid URL."
 msgstr ""
 
-#: includes/functions-player.php:952
+#: includes/functions-player.php:1413
+msgid "Bunny Stream links play with Pro."
+msgstr ""
+
+#: includes/functions-player.php:1452
+#: includes/functions-player.php:1457
 msgid "Unsupported media URL. Use a YouTube, Vimeo, or direct media file link."
 msgstr ""
 
-#: includes/functions-player.php:959
+#: includes/functions-player.php:1464
 msgid "That URL is a video source, but this is an audio playlist."
 msgstr ""
 
-#: includes/functions-player.php:960
+#: includes/functions-player.php:1465
 msgid "That URL is an audio source, but this is a video playlist."
 msgstr ""
 
-#: includes/functions-player.php:1010
+#: includes/functions-player.php:1533
 msgid "Untitled"
 msgstr ""
 
-#: includes/functions-player.php:1021
+#: includes/functions-player.php:1544
 msgid "Could not create the player. Please try again."
 msgstr ""
 
-#: includes/functions-player.php:1074
-#: includes/functions-player.php:1171
+#: includes/functions-player.php:1600
+#: includes/functions-player.php:1697
 msgid "That track could not be found."
+msgstr ""
+
+#: includes/functions.php:402
+msgid "Everyone"
+msgstr ""
+
+#: includes/functions.php:403
+msgid "Logged-in users"
+msgstr ""
+
+#: includes/functions.php:404
+msgid "Logged-out users"
+msgstr ""
+
+#: includes/functions.php:405
+msgid "Members of a level"
+msgstr ""
+
+#: includes/functions.php:406
+msgid "Anyone with the password"
 msgstr ""
 
 #: includes/libs/lex-settings-new/config/tabs/all-options.php:7
@@ -3622,10 +4082,10 @@ msgstr ""
 #: includes/libs/lex-settings-new/config/tabs/settings.php:86
 #: includes/libs/lex-settings-new/config/tabs/settings.php:117
 #: includes/libs/lex-settings-new/config/tabs/settings.php:133
-#: includes/libs/lex-settings-new/config/tabs/settings.php:158
-#: includes/libs/lex-settings-new/config/tabs/settings.php:192
-#: includes/libs/lex-settings-new/config/tabs/settings.php:233
-#: includes/libs/lex-settings-new/config/tabs/settings.php:271
+#: includes/libs/lex-settings-new/config/tabs/settings.php:177
+#: includes/libs/lex-settings-new/config/tabs/settings.php:211
+#: includes/libs/lex-settings-new/config/tabs/settings.php:252
+#: includes/libs/lex-settings-new/config/tabs/settings.php:290
 msgid "- Applies to all players"
 msgstr ""
 
@@ -3661,159 +4121,460 @@ msgstr ""
 msgid "Hover over a button (play, mute, fullscreen) → shows its name as a little bubble (\"Play\", \"Mute\"). Works on video and audio."
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:150
+#: includes/libs/lex-settings-new/config/tabs/settings.php:146
+msgid "Button Links"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:149
+msgid "- Open players from any button"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:154
+msgid "Enable Button Links"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:156
+msgid "Let any button link (#lpl-open-player-ID) open a player or playlist in a popup. Turn this on before pasting button links, off by default to avoid loading player files on every page until you need them."
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:169
 msgid "Playback Controls"
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:155
+#: includes/libs/lex-settings-new/config/tabs/settings.php:174
 msgid "Loading"
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:164
+#: includes/libs/lex-settings-new/config/tabs/settings.php:183
 msgid "How much media loads before the visitor presses play"
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:165
+#: includes/libs/lex-settings-new/config/tabs/settings.php:184
 msgid "<ul><li><strong>Metadata (Recommended)</strong><br>Loads only duration and basic info. Media loads on play.</li><li><strong>None</strong><br>Nothing loads until the visitor presses play. Best for pages with many players.</li><li><strong>Auto</strong><br>Browser starts loading early, before play. Use only when most visitors will play this media.</li></ul>"
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:177
+#: includes/libs/lex-settings-new/config/tabs/settings.php:196
 msgid "Pause Other Players"
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:178
+#: includes/libs/lex-settings-new/config/tabs/settings.php:197
 msgid "When one player starts, all other players on the same page pause automatically.<br><br>Recommended when you have multiple players on the same page."
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:181
+#: includes/libs/lex-settings-new/config/tabs/settings.php:200
 msgid "Pause other players when one starts playing"
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:189
+#: includes/libs/lex-settings-new/config/tabs/settings.php:208
 msgid "Volume & Speed"
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:198
+#: includes/libs/lex-settings-new/config/tabs/settings.php:217
 msgid "How loud players start, from 0% (silent) to 100% (full). Viewers can still adjust during playback."
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:199
+#: includes/libs/lex-settings-new/config/tabs/settings.php:218
 msgid "Starting volume level for all players"
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:210
+#: includes/libs/lex-settings-new/config/tabs/settings.php:229
 msgid "Speed players use when they first load"
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:211
+#: includes/libs/lex-settings-new/config/tabs/settings.php:230
 msgid "Sets the default speed for all players site-wide.<br><br>Override per player or widget as needed.<br><br><strong>Popular choices:</strong> 1.25x or 1.5x for podcasts and lessons."
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:219
+#: includes/libs/lex-settings-new/config/tabs/settings.php:238
 msgid "Available Playback Speeds"
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:220
+#: includes/libs/lex-settings-new/config/tabs/settings.php:239
 msgid "<strong>Uncheck all = use the default set.</strong> Choose which speeds visitors can pick from the player settings menu."
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:221
+#: includes/libs/lex-settings-new/config/tabs/settings.php:240
 msgid "Controls which speeds appear in the player's settings menu.<br><br>Trim the list to keep the menu short — most sites never need 4x.<br><br><strong>Note</strong><br>YouTube and Vimeo only support 0.5x to 2x. Speeds outside that range are hidden automatically on those players."
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:230
+#: includes/libs/lex-settings-new/config/tabs/settings.php:249
 msgid "Time & Seeking"
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:239
+#: includes/libs/lex-settings-new/config/tabs/settings.php:258
 msgid "<ul><li><strong>Remaining Time (Countdown)</strong><br>Counts down from total. Example: -2:30</li><li><strong>Elapsed Time</strong><br>Counts up from zero. Example: 2:30</li></ul>"
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:241
+#: includes/libs/lex-settings-new/config/tabs/settings.php:260
 msgid "Choose what the time counter shows during playback."
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:254
+#: includes/libs/lex-settings-new/config/tabs/settings.php:273
 msgid "Seconds to skip per keyboard shortcut press.<br><ul><li>Arrow right / left — skip forward or back</li><li>Example: 10 sec means each press jumps 10 seconds</li></ul><strong>Note:</strong> Clicking the progress bar always jumps directly to that position."
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:256
+#: includes/libs/lex-settings-new/config/tabs/settings.php:275
 msgid "Seconds to skip per keyboard shortcut press."
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:268
+#: includes/libs/lex-settings-new/config/tabs/settings.php:287
 msgid "Keyboard"
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:277
+#: includes/libs/lex-settings-new/config/tabs/settings.php:296
 msgid "Control playback with keyboard keys:<br><ul><li><strong>Space</strong> — play / pause</li><li><strong>Arrow keys</strong> — seek forward / back</li><li><strong>M</strong> — mute</li><li><strong>F</strong> — fullscreen</li></ul>Works when the player is focused (clicked or tabbed into)."
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:281
+#: includes/libs/lex-settings-new/config/tabs/settings.php:300
 msgid "Enable keyboard shortcuts when the player is focused"
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:288
+#: includes/libs/lex-settings-new/config/tabs/settings.php:307
 msgid "Keyboard shortcuts work even when the player is not focused.<br><br><strong>Caution:</strong> Only enable this if you have one player per page.<br>With multiple players, all of them respond to the same keys at once."
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:291
+#: includes/libs/lex-settings-new/config/tabs/settings.php:310
 msgid "Enable keyboard shortcuts from anywhere on the page"
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:301
-#: includes/libs/lex-settings-new/config/tabs/settings.php:306
+#: includes/libs/lex-settings-new/config/tabs/settings.php:320
+#: includes/libs/lex-settings-new/config/tabs/settings.php:325
 msgid "Video-Only"
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:309
+#: includes/libs/lex-settings-new/config/tabs/settings.php:328
 msgid "- Applies to video players only"
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:312
+#: includes/libs/lex-settings-new/config/tabs/settings.php:331
 msgid "Set once, applies to every video player on your site. Override individually when you need a one-off change.<br><strong>Note:</strong> Reset to Start When Finished is ignored for playlist players. They auto-advance instead."
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:366
+#: includes/libs/lex-settings-new/config/tabs/settings.php:385
 msgid "Enable Playlist Feature"
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:367
+#: includes/libs/lex-settings-new/config/tabs/settings.php:386
 msgid "Disable if you don't need the playlist feature. When disabled, the Playlists menu, playlist shortcode, and playlist-related fields will be hidden."
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:373
+#: includes/libs/lex-settings-new/config/tabs/settings.php:392
 msgid "Automatic Thumbnail"
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:374
+#: includes/libs/lex-settings-new/config/tabs/settings.php:393
 msgid "Use the video provider's thumbnail for playlist items when no custom image is uploaded. Supports YouTube and Vimeo. Private or deleted videos will show no thumbnail."
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:387
+#: includes/libs/lex-settings-new/config/tabs/settings.php:412
+msgid "Labels & Messages"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:424
+msgid "Change the words visitors see. Works for rewording or translating into your language. Leave a field empty to keep the built-in text."
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:429
+msgid "Player Controls"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:433
+msgid "- Button labels and tooltips on every player"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:440
+msgid "Pause"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:443
+msgid "Forward"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:445
+msgid "Unmute"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:450
+msgid "Settings Menu: Back"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:451
+msgid "Speed"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:452
+msgid "Speed: Normal"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:453
+msgid "Quality"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:454
+msgid "Captions"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:455
+msgid "Captions: Turn On"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:456
+msgid "Captions: Turn Off"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:457
+msgid "Picture-in-Picture"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:458
+msgid "Enter Fullscreen"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:459
+msgid "Exit Fullscreen"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:466
+msgid "{seektime} becomes the skip amount in seconds. Shown on layouts with a rewind button."
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:467
+msgid "{seektime} becomes the skip amount in seconds. Shown on layouts with a forward button."
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:468
+msgid "Shown when the Restart button is added to the control bar."
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:469
+msgid "Shown when the Duration display is added to the control bar."
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:470
+msgid "Shown when the Download button is added to the control bar."
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:471
+msgid "Shown in the settings menu only when a video offers several quality sizes."
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:472
+#: includes/libs/lex-settings-new/config/tabs/settings.php:473
+#: includes/libs/lex-settings-new/config/tabs/settings.php:474
+msgid "Shown only on videos that have captions."
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:492
+msgid "- Wording around playlists"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:496
+msgid "Now Playing Label"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:497
+msgid "Shown above the current track on audio playlists with the Large now-playing style. The header and item count wording are set on each playlist."
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:498
+#: includes/playlist/templates/player.php:22
+msgid "Now Playing"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:504
+msgid "Locked Content"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:509
+msgid "- What visitors see when they can't watch"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:515
+msgid "Message"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:516
+msgid "Shown in place of a locked player, playlist, or a locked video or track inside a playlist."
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:517
+msgid "This content is for members only."
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:524
+msgid "Guests-Only Message"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:525
+msgid "Shown to logged-in visitors on content set to \"Logged-out users\"."
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:526
+msgid "This content is only for visitors who are not logged in."
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:533
+msgid "Button Text"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:534
+msgid "Join to watch"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:543
+msgid "Leave empty to use the signup page of Paid Memberships Pro or MemberPress for members-only content, or the registration page (when open) for logged-in-only content. Using another membership plugin? Paste its signup page here."
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:551
+msgid "Login Text"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:552
+msgid "Shown to logged-out visitors under the button. Clear it to hide the line."
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:553
+msgid "Already a member? Log in"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:559
+msgid "Login Link"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:561
+msgid "Leave empty to use the WordPress login page, which brings the visitor back to the same page."
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:570
+msgid "Password Form"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:575
+msgid "- For password-protected players and playlists"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:579
+msgid "Password Prompt"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:580
+msgid "This content is password protected. Enter the password to watch."
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:587
+msgid "Password Button"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:588
+msgid "Unlock"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:595
+msgid "Wrong Password Message"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:596
+msgid "That password is not correct."
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:604
+msgid "Popup"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:609
+msgid "- Button Links and the popup shortcode"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:613
+msgid "Unavailable Message"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:614
+msgid "Shown in the popup when the player or playlist was deleted, unpublished or can't be loaded."
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:615
+msgid "This media is no longer available."
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:627
+#: includes/libs/lex-settings-new/config/tabs/settings.php:633
+msgid "Integrations"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:636
+msgid "- Connect an outside video service"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:648
+msgid "Videos you uploaded to a Bunny Stream library. Browse them and play them inside your own player."
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:650
+msgid "Account API key"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:651
+#: includes/libs/lex-settings-new/config/tabs/settings.php:663
+msgid "Link lifetime"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:656
+msgid "Video and audio files kept in a Bunny storage zone. Browse the folders and play them straight from your own CDN address."
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:658
+msgid "Storage zone name"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:659
+msgid "Storage region"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:660
+msgid "Storage zone password"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:661
+msgid "CDN address"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:662
+msgid "CDN security key"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:679
+msgid "Plain file links from Bunny Storage (for example https://mysite.b-cdn.net/video.mp4) keep playing in the free version."
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:680
+msgid "Upgrade to unlock"
+msgstr ""
+
+#: includes/libs/lex-settings-new/config/tabs/settings.php:692
 msgid "Import/Export"
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:391
-#: includes/libs/lex-settings-new/config/tabs/settings.php:394
-#: includes/libs/lex-settings-new/config/tabs/settings.php:399
+#: includes/libs/lex-settings-new/config/tabs/settings.php:696
+#: includes/libs/lex-settings-new/config/tabs/settings.php:699
+#: includes/libs/lex-settings-new/config/tabs/settings.php:704
 msgid "Export Settings"
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:401
+#: includes/libs/lex-settings-new/config/tabs/settings.php:706
 msgid "Download your current settings as a JSON file for backup."
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:410
-#: includes/libs/lex-settings-new/config/tabs/settings.php:422
+#: includes/libs/lex-settings-new/config/tabs/settings.php:715
+#: includes/libs/lex-settings-new/config/tabs/settings.php:727
 msgid "Import Settings"
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:414
+#: includes/libs/lex-settings-new/config/tabs/settings.php:719
 msgid "Upload Settings File"
 msgstr ""
 
-#: includes/libs/lex-settings-new/config/tabs/settings.php:418
+#: includes/libs/lex-settings-new/config/tabs/settings.php:723
 msgid "Select a previously exported settings JSON file."
 msgstr ""
 
@@ -3826,29 +4587,29 @@ msgid "Multi Quality"
 msgstr ""
 
 #: includes/playlist/ajax-actions.php:26
-#: includes/playlist/ajax-actions.php:74
+#: includes/playlist/ajax-actions.php:78
 msgid "You are not allowed to create players."
 msgstr ""
 
-#: includes/playlist/ajax-actions.php:91
+#: includes/playlist/ajax-actions.php:95
 msgid "Paste at least one URL, one per line."
 msgstr ""
 
 #. translators: 1: number of URLs pasted. 2: maximum allowed per batch.
-#: includes/playlist/ajax-actions.php:98
+#: includes/playlist/ajax-actions.php:102
 msgid "Too many URLs: %1$d pasted, %2$d is the maximum per batch. Nothing was added."
 msgstr ""
 
-#: includes/playlist/ajax-actions.php:151
-#: includes/playlist/ajax-actions.php:176
+#: includes/playlist/ajax-actions.php:156
+#: includes/playlist/ajax-actions.php:181
 msgid "You are not allowed to edit this track."
 msgstr ""
 
-#: includes/shortcodes/class-player-shortcode.php:84
+#: includes/shortcodes/class-player-shortcode.php:107
 msgid "Player ID is required. Usage: [lean_player id=\"123\"]"
 msgstr ""
 
-#: includes/shortcodes/class-player-shortcode.php:101
+#: includes/shortcodes/class-player-shortcode.php:131
 msgid "Player type is not set."
 msgstr ""
 

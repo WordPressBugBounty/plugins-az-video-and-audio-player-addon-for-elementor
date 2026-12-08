@@ -353,6 +353,12 @@ class Live_Preview_Ajax {
             $config['portrait_max_height'] = $portrait_max_height;
         }
 
+        $max_width = $this->post_str( '_max_width' );
+        if ( $max_width !== '' ) {
+            $config['max_width']    = $max_width;
+            $config['player_align'] = $this->post_str( '_player_align', 'center' );
+        }
+
         $primary_color = $this->post_str( '_primary_color' );
         if ( $primary_color !== '' ) {
             $config['per_player_primary_color'] = $primary_color;

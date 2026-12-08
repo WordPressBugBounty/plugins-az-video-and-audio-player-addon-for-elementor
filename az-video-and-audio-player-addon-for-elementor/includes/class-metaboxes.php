@@ -344,6 +344,21 @@ class Metaboxes {
                 'placeholder' => '70vh',
                 'group' => 'video_options',
             ],
+            '_max_width' => [
+                'type' => 'text',
+                'label' => __('Max Width', 'vapfem'),
+                'desc' => __('How wide this player may get. Leave empty to fill the space it sits in.', 'vapfem'),
+                'placeholder' => __('e.g. 300px or 60%', 'vapfem'),
+                'group' => 'playback_options',
+            ],
+            '_player_align' => [
+                'type' => 'select',
+                'label' => __('Alignment', 'vapfem'),
+                'desc' => __('Where the player sits when it is narrower than its space. Only used when Max Width is set.', 'vapfem'),
+                'options' => leanpl_get_player_align_options(),
+                'default' => 'center',
+                'group' => 'playback_options',
+            ],
             '_tooltips_controls' => [
                 'type' => 'select',
                 'label' => __('Control Button Tooltips', 'vapfem'),

@@ -2,9 +2,9 @@
 Contributors: azplugins
 Tags: video player, audio player, playlist, elementor, YouTube player
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 3.5.1
+Stable tag: 3.6.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -214,6 +214,12 @@ Yes. Store each post's YouTube or Vimeo link in a custom field (for example an A
 To keep one saved player's look and settings instead, set Player Source to Saved Player, pick the player, open the Source Override section, and choose the field from the dynamic tags on the "Video Source Override" box. That box takes YouTube, Vimeo, Bunny Stream (Pro) and video file links, or an ID for the saved player's own service. Posts with an empty field play the saved player's own video. Members-only saved players always play their own video.
 
 == Changelog ==
+= Version: 3.6.0 =
+* Added: Max Width and alignment for saved players.
+* Fixed: Copy boxes show the real shortcode right after the first Publish.
+* Improved: Tested with WordPress 7.2.
+* Improved: Updated the translation file with all new texts.
+
 = Version: 3.5.1 =
 * Fixed: Audio player spilling out of its box on some themes.
 

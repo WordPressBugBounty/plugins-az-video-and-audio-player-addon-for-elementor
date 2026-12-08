@@ -316,7 +316,7 @@
   flex-direction: column;
 }
 
-.lpl-playlist__item:not(.lpl-playlist__item--active):hover {
+.lpl-playlist__item:not(.lpl-playlist__item--active):not([aria-disabled="true"]):hover {
   background: var(--lpl-playlist-bg-hover);
   border-color: var(--lpl-playlist-border-active);
 }
@@ -668,12 +668,12 @@
 }
 
 /* active-only hover, with thumbnail: show overlay */
-.lpl-playlist.lpl--play-icon-active-only:not(.lpl--hide-thumbnails) .lpl-playlist__item:not(.lpl-playlist__item--active):hover .lpl-playlist__item-thumb-overlay {
+.lpl-playlist.lpl--play-icon-active-only:not(.lpl--hide-thumbnails) .lpl-playlist__item:not(.lpl-playlist__item--active):not([aria-disabled="true"]):hover .lpl-playlist__item-thumb-overlay {
   display: flex;
 }
 
 /* active-only hover, no thumbnail: show row icon */
-.lpl-playlist.lpl--play-icon-active-only.lpl--hide-thumbnails .lpl-playlist__item:not(.lpl-playlist__item--active):hover .lpl-playlist__item-icon-wrap {
+.lpl-playlist.lpl--play-icon-active-only.lpl--hide-thumbnails .lpl-playlist__item:not(.lpl-playlist__item--active):not([aria-disabled="true"]):hover .lpl-playlist__item-icon-wrap {
   display: flex;
 }
 
@@ -739,7 +739,7 @@
   background: color-mix(in srgb, var(--wp-color-white) 6%, transparent);
 }
 
-.lpl-playlist.lpl--bg-gradient .lpl-playlist__item:not(.lpl-playlist__item--active):hover {
+.lpl-playlist.lpl--bg-gradient .lpl-playlist__item:not(.lpl-playlist__item--active):not([aria-disabled="true"]):hover {
   background: color-mix(in srgb, var(--wp-color-white) 12%, transparent);
 }
 
@@ -1089,6 +1089,31 @@
 }
 
 .lpl-playlist__items-wrap--grid .lpl-playlist__item--locked .lpl-playlist__item-lock {
+  margin-left: auto;
+}
+
+/* ─── Listen in order ───────────────────────────────────────────────────────
+   Items the visitor can't pick carry aria-disabled (set by the template,
+   kept in step by playlist.js). Hover rules above skip them; heard items
+   get --done and show a check mark. Presentation only. */
+
+.lpl-playlist .lpl-playlist__item[aria-disabled="true"] {
+  cursor: default;
+}
+
+.lpl-playlist__item-done {
+  display: none;
+  flex-shrink: 0;
+  width: 14px;
+  height: 14px;
+  fill: var(--lpl-playlist-accent, currentColor);
+}
+
+.lpl-playlist__item--done .lpl-playlist__item-done {
+  display: block;
+}
+
+.lpl-playlist__items-wrap--grid .lpl-playlist__item--done .lpl-playlist__item-done {
   margin-left: auto;
 }
 

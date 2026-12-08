@@ -164,6 +164,12 @@
         player.on('playing', markItemPlaying.bind(null, $playlist));
         player.on('pause ended', unmarkItemPlaying.bind(null, $playlist));
 
+        // Bound before playNextIfAny so the check lands on the track that
+        // just finished, before the active item moves on.
+        if (config.listen_in_order) {
+            player.on('ended', markItemDone.bind(null, $playlist));
+        }
+
         if (config.autoplay_next) {
             player.on('ended', playNextIfAny.bind(null, $playlist, player, $loading));
         }
@@ -185,7 +191,13 @@
     }
 
     function handleItemClick($playlist, player, $loading, e) {
-        selectItem($(e.currentTarget), $playlist, player, $loading);
+        var $item = $(e.currentTarget);
+
+        if (isPickBlocked($item, $playlist)) {
+            return;
+        }
+
+        selectItem($item, $playlist, player, $loading);
     }
 
     function handleItemKeydown($playlist, player, $loading, e) {
@@ -197,11 +209,18 @@
 
         var $item = $(e.target).closest('.lpl-playlist__item');
 
-        if (!$item.length) {
+        if (!$item.length || isPickBlocked($item, $playlist)) {
             return;
         }
 
         selectItem($item, $playlist, player, $loading);
+    }
+
+    // Listen in order: visitors can't pick a track from the list. Only the
+    // active one stays clickable (pause / resume); autoplay next moves on.
+    function isPickBlocked($item, $playlist) {
+        var config = $playlist.data('lpl-playlist-config') || {};
+        return !!config.listen_in_order && !$item.hasClass('lpl-playlist__item--active');
     }
 
     function selectItem($item, $playlist, player, $loading) {
@@ -323,6 +342,10 @@
 
     function unmarkItemPlaying($playlist) {
         getActiveItem($playlist).removeClass('lpl-playlist__item--playing');
+    }
+
+    function markItemDone($playlist) {
+        getActiveItem($playlist).addClass('lpl-playlist__item--done');
     }
 
     function playNextIfAny($playlist, player, $loading) {
@@ -481,6 +504,12 @@
         $item
             .addClass('lpl-playlist__item--active lpl-playlist__item--loading')
             .attr('aria-pressed', 'true');
+
+        // Listen in order: every item but the active one is not pickable.
+        if (($playlist.data('lpl-playlist-config') || {}).listen_in_order) {
+            $playlist.find('.lpl-playlist__item').attr('aria-disabled', 'true');
+            $item.removeAttr('aria-disabled');
+        }
     }
 
     function showLoading($loading) {

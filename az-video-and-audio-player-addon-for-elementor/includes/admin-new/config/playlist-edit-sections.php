@@ -259,5 +259,13 @@ return [
       'step' => 1,
       'pro'  => ['onclick' => 'openUpgradeModal'],
     ],
+    // Whole-field lock like _playlist_start_item. A switch row has no
+    // locked mode in field-switch.php, so the partial draws the locked row.
+    '_playlist_listen_in_order' => [
+      'type'    => 'switch',
+      'options' => [ '1' => __('Yes', 'vapfem'), '0' => __('No', 'vapfem') ],
+      'default' => '0',
+      'pro'     => ['onclick' => 'openUpgradeModal'],
+    ],
   ],
 ];

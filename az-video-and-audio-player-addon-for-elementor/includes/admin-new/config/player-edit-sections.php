@@ -126,6 +126,8 @@ return [
     '_audio_title' => [ 'type' => 'text' ],
     '_ratio'       => [ 'type' => 'select', 'options' => leanpl_get_ratio_options() ],
     '_portrait_max_height' => [ 'type' => 'text' ],
+    '_max_width'           => [ 'type' => 'text' ],
+    '_player_align'        => [ 'type' => 'select', 'options' => leanpl_get_player_align_options() ],
 
     '_autoplay'           => [ 'type' => 'select', 'options' => $yes_no_inherit ],
     '_muted'              => [ 'type' => 'select', 'options' => $yes_no_inherit ],

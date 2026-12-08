@@ -58,5 +58,6 @@ function leanpl_get_playlist_meta_field_schema() {
         // Behavior
         'autoplay_next'         => [ 'sanitize' => 'sanitize_key', 'checkbox' => true ],
         'start_item'            => [ 'sanitize' => 'absint' ],
+        'listen_in_order'       => [ 'sanitize' => 'sanitize_key', 'checkbox' => true ],
     ];
 }
